@@ -1,0 +1,1274 @@
+[
+  {
+    "title": "Account Executive, Media & Entertainment",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8945798002",
+    "source": "Greenhouse",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:37:46.291Z",
+    "final_url": "https://boards-api.greenhouse.io/v1/boards/discord/jobs/8945798002?questions=true",
+    "duration_ms": 746,
+    "evidence": [
+      "robots.txt HTTP 200",
+      "HTTP 200",
+      "Posting ID 8945798002",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:37:46.291Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "robots.txt HTTP 200",
+          "HTTP 200",
+          "Posting ID 8945798002",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1190,
+    "sent_at": "2026-12-23T11:37:45.351736+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Job unavailable on its board and individual API.",
+    "method": "Public ATS + direct posting",
+    "final_url": "https://job-boards.greenhouse.io/fspco-op012325/jobs/8524868002",
+    "url": "https://job-boards.greenhouse.io/fspco-op012325/jobs/8524868002",
+    "source": "Greenhouse",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:37:48.303Z",
+    "duration_ms": 1544,
+    "evidence": [
+      "HTTP 404",
+      "robots.txt HTTP 200",
+      "Direct posting HTTP 302",
+      "Employer board redirected the job with error=true",
+      "Official board HTTP 200",
+      "ID 8524868002 absent from all 4 published jobs",
+      "Confirmed closed",
+      "Job unavailable on its board and individual API."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:37:48.303Z",
+        "method": "Public ATS + direct posting",
+        "reason": "Job unavailable on its board and individual API.",
+        "evidence": [
+          "HTTP 404",
+          "robots.txt HTTP 200",
+          "Direct posting HTTP 302",
+          "Employer board redirected the job with error=true",
+          "Official board HTTP 200",
+          "ID 8524868002 absent from all 4 published jobs",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1639,
+    "sent_at": "2026-12-23T11:37:46.896395+00:00"
+  },
+  {
+    "title": "Account Director",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://jobs.lever.co/veeva/9ac55b31-df46-4acb-b305-2c0b7ed56027",
+    "source": "Lever",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:37:50.039Z",
+    "final_url": "https://api.lever.co/v0/postings/veeva/9ac55b31-df46-4acb-b305-2c0b7ed56027?mode=json",
+    "duration_ms": 1298,
+    "evidence": [
+      "robots.txt HTTP 200",
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 200",
+      "Posting ID 9ac55b31-df46-4acb-b305-2c0b7ed56027",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:37:50.039Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "robots.txt HTTP 200",
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 200",
+          "Posting ID 9ac55b31-df46-4acb-b305-2c0b7ed56027",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1480,
+    "sent_at": "2026-12-23T11:37:48.887171+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Posting unavailable on both Lever and its public API.",
+    "method": "Public ATS + direct posting",
+    "final_url": "https://jobs.lever.co/waabi/ad3c77da-5607-4c4f-8784-8407478cbace",
+    "url": "https://jobs.lever.co/waabi/ad3c77da-5607-4c4f-8784-8407478cbace",
+    "source": "Lever",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:37:54.006Z",
+    "duration_ms": 2617,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 404",
+      "robots.txt HTTP 200",
+      "Crawl delay respected \u00b7 1s",
+      "Direct posting HTTP 404",
+      "Confirmed closed",
+      "Posting unavailable on both Lever and its public API."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:37:54.006Z",
+        "method": "Public ATS + direct posting",
+        "reason": "Posting unavailable on both Lever and its public API.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 404",
+          "robots.txt HTTP 200",
+          "Crawl delay respected \u00b7 1s",
+          "Direct posting HTTP 404",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 2889,
+    "sent_at": "2026-12-23T11:37:51.470552+00:00"
+  },
+  {
+    "title": "Paid Growth Lead, International",
+    "company": "Ramp",
+    "status": "Active",
+    "reason": "Matching published posting on application route.",
+    "url": "https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b",
+    "source": "Ashby",
+    "method": "Application destination",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:37:56.833Z",
+    "final_url": "https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b/application",
+    "duration_ms": 1518,
+    "evidence": [
+      "robots.txt HTTP 200",
+      "HTTP 200",
+      "Posting ID a6f959cb-1076-40d5-bfd1-7293cc77826b",
+      "Confirmed open",
+      "Matching published posting on application route."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:37:56.833Z",
+        "method": "Application destination",
+        "reason": "Matching published posting on application route.",
+        "evidence": [
+          "robots.txt HTTP 200",
+          "HTTP 200",
+          "Posting ID a6f959cb-1076-40d5-bfd1-7293cc77826b",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1619,
+    "sent_at": "2026-12-23T11:37:55.461675+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Publisher returned missing job and application pages.",
+    "final_url": "https://jobs.ashbyhq.com/pear/2e402180-023c-4c4a-87bf-a14cfe96be26",
+    "method": "Application + direct posting",
+    "url": "https://jobs.ashbyhq.com/pear/2e402180-023c-4c4a-87bf-a14cfe96be26",
+    "source": "Ashby",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:37:58.310Z",
+    "duration_ms": 1007,
+    "evidence": [
+      "robots.txt HTTP 200",
+      "HTTP 404",
+      "Direct posting HTTP 404",
+      "Confirmed closed",
+      "Publisher returned missing job and application pages."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:37:58.310Z",
+        "method": "Application + direct posting",
+        "reason": "Publisher returned missing job and application pages.",
+        "evidence": [
+          "robots.txt HTTP 200",
+          "HTTP 404",
+          "Direct posting HTTP 404",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1117,
+    "sent_at": "2026-12-23T11:37:57.432844+00:00"
+  },
+  {
+    "title": "Data Engineer",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8942144002",
+    "source": "Greenhouse",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:37:59.166Z",
+    "final_url": "https://boards-api.greenhouse.io/v1/boards/discord/jobs/8942144002?questions=true",
+    "duration_ms": 361,
+    "evidence": [
+      "HTTP 200",
+      "Posting ID 8942144002",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:37:59.166Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "HTTP 200",
+          "Posting ID 8942144002",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 500,
+    "sent_at": "2026-12-23T11:37:58.903382+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Job unavailable on its board and individual API.",
+    "method": "Public ATS + direct posting",
+    "final_url": "https://job-boards.greenhouse.io/darkwolfsolutions/jobs/7714939003",
+    "url": "https://job-boards.greenhouse.io/darkwolfsolutions/jobs/7714939003",
+    "source": "Greenhouse",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:38:00.965Z",
+    "duration_ms": 1341,
+    "evidence": [
+      "HTTP 404",
+      "Direct posting HTTP 302",
+      "Employer board redirected the job with error=true",
+      "Official board HTTP 200",
+      "ID 7714939003 absent from all 27 published jobs",
+      "Confirmed closed",
+      "Job unavailable on its board and individual API."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:00.965Z",
+        "method": "Public ATS + direct posting",
+        "reason": "Job unavailable on its board and individual API.",
+        "evidence": [
+          "HTTP 404",
+          "Direct posting HTTP 302",
+          "Employer board redirected the job with error=true",
+          "Official board HTTP 200",
+          "ID 7714939003 absent from all 27 published jobs",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1486,
+    "sent_at": "2026-12-23T11:37:59.757141+00:00"
+  },
+  {
+    "title": "Associate Technical Consultant - Entry-Level Consulting",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://jobs.lever.co/veeva/e9ce0011-8df8-4d86-aeaf-658ba48122be",
+    "source": "Lever",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:38:02.738Z",
+    "final_url": "https://api.lever.co/v0/postings/veeva/e9ce0011-8df8-4d86-aeaf-658ba48122be?mode=json",
+    "duration_ms": 1296,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 200",
+      "Posting ID e9ce0011-8df8-4d86-aeaf-658ba48122be",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:02.738Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 200",
+          "Posting ID e9ce0011-8df8-4d86-aeaf-658ba48122be",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1467,
+    "sent_at": "2026-12-23T11:38:01.596236+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Posting unavailable on both Lever and its public API.",
+    "method": "Public ATS + direct posting",
+    "final_url": "https://jobs.lever.co/covariant/6578b4ae-8ce4-4921-9df5-6358334bb64a",
+    "url": "https://jobs.lever.co/covariant/6578b4ae-8ce4-4921-9df5-6358334bb64a",
+    "source": "Lever",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:38:06.695Z",
+    "duration_ms": 2620,
+    "evidence": [
+      "robots.txt HTTP 200",
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 404",
+      "robots.txt HTTP 200",
+      "Crawl delay respected \u00b7 1s",
+      "Direct posting HTTP 404",
+      "Confirmed closed",
+      "Posting unavailable on both Lever and its public API."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:06.695Z",
+        "method": "Public ATS + direct posting",
+        "reason": "Posting unavailable on both Lever and its public API.",
+        "evidence": [
+          "robots.txt HTTP 200",
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 404",
+          "robots.txt HTTP 200",
+          "Crawl delay respected \u00b7 1s",
+          "Direct posting HTTP 404",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 2784,
+    "sent_at": "2026-12-23T11:38:04.165680+00:00"
+  },
+  {
+    "title": "Technical Recruiter | Engineering",
+    "company": "Ramp",
+    "status": "Active",
+    "reason": "Matching published posting on application route.",
+    "url": "https://jobs.ashbyhq.com/ramp/624cd0cc-7471-4c9a-99be-56b90809d2ce",
+    "source": "Ashby",
+    "method": "Application destination",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:38:08.409Z",
+    "final_url": "https://jobs.ashbyhq.com/ramp/624cd0cc-7471-4c9a-99be-56b90809d2ce/application",
+    "duration_ms": 504,
+    "evidence": [
+      "HTTP 200",
+      "Posting ID 624cd0cc-7471-4c9a-99be-56b90809d2ce",
+      "Confirmed open",
+      "Matching published posting on application route."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:08.409Z",
+        "method": "Application destination",
+        "reason": "Matching published posting on application route.",
+        "evidence": [
+          "HTTP 200",
+          "Posting ID 624cd0cc-7471-4c9a-99be-56b90809d2ce",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 615,
+    "sent_at": "2026-12-23T11:38:08.051763+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Publisher returned missing job and application pages.",
+    "final_url": "https://jobs.ashbyhq.com/AeroVect/305cb89e-4452-40a3-82c0-86a2fff51d02",
+    "method": "Application + direct posting",
+    "url": "https://jobs.ashbyhq.com/AeroVect/305cb89e-4452-40a3-82c0-86a2fff51d02",
+    "source": "Ashby",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:38:09.599Z",
+    "duration_ms": 746,
+    "evidence": [
+      "HTTP 404",
+      "Direct posting HTTP 404",
+      "Confirmed closed",
+      "Publisher returned missing job and application pages."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:09.599Z",
+        "method": "Application + direct posting",
+        "reason": "Publisher returned missing job and application pages.",
+        "evidence": [
+          "HTTP 404",
+          "Direct posting HTTP 404",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 816,
+    "sent_at": "2026-12-23T11:38:09.019100+00:00"
+  },
+  {
+    "title": "Engineering Manager, Platform Security",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8649856002",
+    "source": "Greenhouse",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:38:10.386Z",
+    "final_url": "https://boards-api.greenhouse.io/v1/boards/discord/jobs/8649856002?questions=true",
+    "duration_ms": 373,
+    "evidence": [
+      "robots.txt HTTP 200",
+      "HTTP 200",
+      "Posting ID 8649856002",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:10.386Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "robots.txt HTTP 200",
+          "HTTP 200",
+          "Posting ID 8649856002",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 440,
+    "sent_at": "2026-12-23T11:38:10.188611+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Job unavailable on its board and individual API.",
+    "method": "Public ATS + direct posting",
+    "final_url": "https://job-boards.greenhouse.io/didi/jobs/7859576",
+    "url": "https://job-boards.greenhouse.io/didi/jobs/7859576",
+    "source": "Greenhouse",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:38:12.195Z",
+    "duration_ms": 1396,
+    "evidence": [
+      "HTTP 404",
+      "robots.txt HTTP 200",
+      "Direct posting HTTP 302",
+      "Employer board redirected the job with error=true",
+      "Official board HTTP 200",
+      "ID 7859576 absent from all 10 published jobs",
+      "Confirmed closed",
+      "Job unavailable on its board and individual API."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:12.195Z",
+        "method": "Public ATS + direct posting",
+        "reason": "Job unavailable on its board and individual API.",
+        "evidence": [
+          "HTTP 404",
+          "robots.txt HTTP 200",
+          "Direct posting HTTP 302",
+          "Employer board redirected the job with error=true",
+          "Official board HTTP 200",
+          "ID 7859576 absent from all 10 published jobs",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1441,
+    "sent_at": "2026-12-23T11:38:10.983962+00:00"
+  },
+  {
+    "title": "Director - Medtech Strategy - China",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://jobs.lever.co/veeva/60dee690-248c-4635-8995-eb6061ff97b1",
+    "source": "Lever",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:38:14.174Z",
+    "final_url": "https://api.lever.co/v0/postings/veeva/60dee690-248c-4635-8995-eb6061ff97b1?mode=json",
+    "duration_ms": 1284,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 200",
+      "Posting ID 60dee690-248c-4635-8995-eb6061ff97b1",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:14.174Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 200",
+          "Posting ID 60dee690-248c-4635-8995-eb6061ff97b1",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1627,
+    "sent_at": "2026-12-23T11:38:12.777331+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Posting unavailable on both Lever and its public API.",
+    "method": "Public ATS + direct posting",
+    "final_url": "https://jobs.lever.co/klue/b88e45c3-c067-410b-a7d3-ca23142b9bef",
+    "url": "https://jobs.lever.co/klue/b88e45c3-c067-410b-a7d3-ca23142b9bef",
+    "source": "Lever",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:38:18.951Z",
+    "duration_ms": 3599,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 404",
+      "Crawl delay respected \u00b7 1s",
+      "Direct posting HTTP 404",
+      "Confirmed closed",
+      "Posting unavailable on both Lever and its public API."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:18.951Z",
+        "method": "Public ATS + direct posting",
+        "reason": "Posting unavailable on both Lever and its public API.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 404",
+          "Crawl delay respected \u00b7 1s",
+          "Direct posting HTTP 404",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 3701,
+    "sent_at": "2026-12-23T11:38:15.507304+00:00"
+  },
+  {
+    "title": "HRIS Analyst (Workday)",
+    "company": "Ramp",
+    "status": "Active",
+    "reason": "Matching published posting on application route.",
+    "url": "https://jobs.ashbyhq.com/ramp/a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+    "source": "Ashby",
+    "method": "Application destination",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:38:20.759Z",
+    "final_url": "https://jobs.ashbyhq.com/ramp/a11f7720-f3a8-4e86-9cc6-562bb11420b2/application",
+    "duration_ms": 576,
+    "evidence": [
+      "HTTP 200",
+      "Posting ID a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+      "Confirmed open",
+      "Matching published posting on application route."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:20.759Z",
+        "method": "Application destination",
+        "reason": "Matching published posting on application route.",
+        "evidence": [
+          "HTTP 200",
+          "Posting ID a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 682,
+    "sent_at": "2026-12-23T11:38:20.310316+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Publisher returned missing job and application pages.",
+    "final_url": "https://jobs.ashbyhq.com/Bizly/adcd027f-ead4-4f59-a73f-42af31cd592a",
+    "method": "Application + direct posting",
+    "url": "https://jobs.ashbyhq.com/Bizly/adcd027f-ead4-4f59-a73f-42af31cd592a",
+    "source": "Ashby",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:38:21.883Z",
+    "duration_ms": 698,
+    "evidence": [
+      "HTTP 404",
+      "Direct posting HTTP 404",
+      "Confirmed closed",
+      "Publisher returned missing job and application pages."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:21.883Z",
+        "method": "Application + direct posting",
+        "reason": "Publisher returned missing job and application pages.",
+        "evidence": [
+          "HTTP 404",
+          "Direct posting HTTP 404",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 780,
+    "sent_at": "2026-12-23T11:38:21.347473+00:00"
+  },
+  {
+    "title": "Senior Litigation Counsel",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8970856002",
+    "source": "Greenhouse",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:38:22.694Z",
+    "final_url": "https://boards-api.greenhouse.io/v1/boards/discord/jobs/8970856002?questions=true",
+    "duration_ms": 355,
+    "evidence": [
+      "HTTP 200",
+      "Posting ID 8970856002",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:22.694Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "HTTP 200",
+          "Posting ID 8970856002",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 441,
+    "sent_at": "2026-12-23T11:38:22.486317+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Job unavailable on its board and individual API.",
+    "method": "Public ATS + direct posting",
+    "final_url": "https://job-boards.greenhouse.io/integra/jobs/5134592008",
+    "url": "https://job-boards.greenhouse.io/integra/jobs/5134592008",
+    "source": "Greenhouse",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:38:24.346Z",
+    "duration_ms": 1143,
+    "evidence": [
+      "HTTP 404",
+      "Direct posting HTTP 302",
+      "Employer board redirected the job with error=true",
+      "Official board HTTP 200",
+      "ID 5134592008 absent from all 12 published jobs",
+      "Confirmed closed",
+      "Job unavailable on its board and individual API."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:24.346Z",
+        "method": "Public ATS + direct posting",
+        "reason": "Job unavailable on its board and individual API.",
+        "evidence": [
+          "HTTP 404",
+          "Direct posting HTTP 302",
+          "Employer board redirected the job with error=true",
+          "Official board HTTP 200",
+          "ID 5134592008 absent from all 12 published jobs",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1303,
+    "sent_at": "2026-12-23T11:38:23.279576+00:00"
+  },
+  {
+    "title": "Master Class - Business Consultant - Life Sciences Consulting",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://jobs.lever.co/veeva/bf0d1b6b-54cc-4144-9dbd-f6486c848109",
+    "source": "Lever",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:38:26.237Z",
+    "final_url": "https://api.lever.co/v0/postings/veeva/bf0d1b6b-54cc-4144-9dbd-f6486c848109?mode=json",
+    "duration_ms": 1461,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 200",
+      "Posting ID bf0d1b6b-54cc-4144-9dbd-f6486c848109",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:26.237Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 200",
+          "Posting ID bf0d1b6b-54cc-4144-9dbd-f6486c848109",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1532,
+    "sent_at": "2026-12-23T11:38:24.936793+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Posting unavailable on both Lever and its public API.",
+    "method": "Public ATS + direct posting",
+    "final_url": "https://jobs.lever.co/lendbuzz/20680ca7-89fb-4fb4-9b5c-c0e3ab78deff",
+    "url": "https://jobs.lever.co/lendbuzz/20680ca7-89fb-4fb4-9b5c-c0e3ab78deff",
+    "source": "Lever",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:38:46.595Z",
+    "duration_ms": 19152,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 404",
+      "Crawl delay respected \u00b7 1s",
+      "Direct posting HTTP 404",
+      "Confirmed closed",
+      "Posting unavailable on both Lever and its public API."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:46.595Z",
+        "method": "Public ATS + direct posting",
+        "reason": "Posting unavailable on both Lever and its public API.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 404",
+          "Crawl delay respected \u00b7 1s",
+          "Direct posting HTTP 404",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 19259,
+    "sent_at": "2026-12-23T11:38:27.577093+00:00"
+  },
+  {
+    "title": "Manager, Sales Development | Commercial",
+    "company": "Ramp",
+    "status": "Active",
+    "reason": "Matching published posting on application route.",
+    "url": "https://jobs.ashbyhq.com/ramp/f1ebd439-56ed-4d12-a8fd-979c74604eca",
+    "source": "Ashby",
+    "method": "Application destination",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:38:48.342Z",
+    "final_url": "https://jobs.ashbyhq.com/ramp/f1ebd439-56ed-4d12-a8fd-979c74604eca/application",
+    "duration_ms": 559,
+    "evidence": [
+      "HTTP 200",
+      "Posting ID f1ebd439-56ed-4d12-a8fd-979c74604eca",
+      "Confirmed open",
+      "Matching published posting on application route."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:48.342Z",
+        "method": "Application destination",
+        "reason": "Matching published posting on application route.",
+        "evidence": [
+          "HTTP 200",
+          "Posting ID f1ebd439-56ed-4d12-a8fd-979c74604eca",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 644,
+    "sent_at": "2026-12-23T11:38:47.938590+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Publisher returned missing job and application pages.",
+    "final_url": "https://jobs.ashbyhq.com/patreon/2aff03b3-c9be-4590-968c-8439c090c2f2",
+    "method": "Application + direct posting",
+    "url": "https://jobs.ashbyhq.com/patreon/2aff03b3-c9be-4590-968c-8439c090c2f2",
+    "source": "Ashby",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:38:49.525Z",
+    "duration_ms": 710,
+    "evidence": [
+      "HTTP 404",
+      "Direct posting HTTP 404",
+      "Confirmed closed",
+      "Publisher returned missing job and application pages."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:49.525Z",
+        "method": "Application + direct posting",
+        "reason": "Publisher returned missing job and application pages.",
+        "evidence": [
+          "HTTP 404",
+          "Direct posting HTTP 404",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 815,
+    "sent_at": "2026-12-23T11:38:48.942411+00:00"
+  },
+  {
+    "title": "Senior Manager, Global Indirect Tax",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8907804002",
+    "source": "Greenhouse",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:38:50.320Z",
+    "final_url": "https://boards-api.greenhouse.io/v1/boards/discord/jobs/8907804002?questions=true",
+    "duration_ms": 365,
+    "evidence": [
+      "HTTP 200",
+      "Posting ID 8907804002",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:50.320Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "HTTP 200",
+          "Posting ID 8907804002",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 440,
+    "sent_at": "2026-12-23T11:38:50.110823+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Job unavailable on its board and individual API.",
+    "method": "Public ATS + direct posting",
+    "final_url": "https://job-boards.greenhouse.io/integrainterns/jobs/5134523008",
+    "url": "https://job-boards.greenhouse.io/integrainterns/jobs/5134523008",
+    "source": "Greenhouse",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:38:51.850Z",
+    "duration_ms": 1103,
+    "evidence": [
+      "HTTP 404",
+      "Direct posting HTTP 302",
+      "Employer board redirected the job with error=true",
+      "Official board HTTP 200",
+      "ID 5134523008 absent from all 7 published jobs",
+      "Confirmed closed",
+      "Job unavailable on its board and individual API."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:51.850Z",
+        "method": "Public ATS + direct posting",
+        "reason": "Job unavailable on its board and individual API.",
+        "evidence": [
+          "HTTP 404",
+          "Direct posting HTTP 302",
+          "Employer board redirected the job with error=true",
+          "Official board HTTP 200",
+          "ID 5134523008 absent from all 7 published jobs",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1182,
+    "sent_at": "2026-12-23T11:38:50.905715+00:00"
+  },
+  {
+    "title": "QA Engineer for Mobile (Remote)",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://jobs.lever.co/veeva/1d0dc58c-05db-43df-aac1-72d32f85d2fc",
+    "source": "Lever",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:38:53.639Z",
+    "final_url": "https://api.lever.co/v0/postings/veeva/1d0dc58c-05db-43df-aac1-72d32f85d2fc?mode=json",
+    "duration_ms": 1297,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 200",
+      "Posting ID 1d0dc58c-05db-43df-aac1-72d32f85d2fc",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:53.639Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 200",
+          "Posting ID 1d0dc58c-05db-43df-aac1-72d32f85d2fc",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1508,
+    "sent_at": "2026-12-23T11:38:52.446824+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Posting unavailable on both Lever and its public API.",
+    "method": "Public ATS + direct posting",
+    "final_url": "https://jobs.lever.co/nimblerx/f1b1c7ab-60f4-4051-93ea-d2dbba1cee9c",
+    "url": "https://jobs.lever.co/nimblerx/f1b1c7ab-60f4-4051-93ea-d2dbba1cee9c",
+    "source": "Lever",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:38:58.123Z",
+    "duration_ms": 3180,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 404",
+      "Crawl delay respected \u00b7 1s",
+      "Direct posting HTTP 404",
+      "Confirmed closed",
+      "Posting unavailable on both Lever and its public API."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:38:58.123Z",
+        "method": "Public ATS + direct posting",
+        "reason": "Posting unavailable on both Lever and its public API.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 404",
+          "Crawl delay respected \u00b7 1s",
+          "Direct posting HTTP 404",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 3503,
+    "sent_at": "2026-12-23T11:38:55.059130+00:00"
+  },
+  {
+    "title": "Product Operations | General Builder (All Levels)",
+    "company": "Ramp",
+    "status": "Active",
+    "reason": "Matching published posting on application route.",
+    "url": "https://jobs.ashbyhq.com/ramp/e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+    "source": "Ashby",
+    "method": "Application destination",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:39:00.027Z",
+    "final_url": "https://jobs.ashbyhq.com/ramp/e0cca3aa-24f7-46ca-9493-9984a7ae2285/application",
+    "duration_ms": 519,
+    "evidence": [
+      "HTTP 200",
+      "Posting ID e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+      "Confirmed open",
+      "Matching published posting on application route."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:39:00.027Z",
+        "method": "Application destination",
+        "reason": "Matching published posting on application route.",
+        "evidence": [
+          "HTTP 200",
+          "Posting ID e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 642,
+    "sent_at": "2026-12-23T11:38:59.664932+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Publisher returned missing job and application pages.",
+    "final_url": "https://jobs.ashbyhq.com/GPTZero/e1f12af2-d017-4fca-a9af-99431d989d53",
+    "method": "Application + direct posting",
+    "url": "https://jobs.ashbyhq.com/GPTZero/e1f12af2-d017-4fca-a9af-99431d989d53",
+    "source": "Ashby",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:39:01.502Z",
+    "duration_ms": 924,
+    "evidence": [
+      "HTTP 404",
+      "Direct posting HTTP 404",
+      "Confirmed closed",
+      "Publisher returned missing job and application pages."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:39:01.502Z",
+        "method": "Application + direct posting",
+        "reason": "Publisher returned missing job and application pages.",
+        "evidence": [
+          "HTTP 404",
+          "Direct posting HTTP 404",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1066,
+    "sent_at": "2026-12-23T11:39:00.668930+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "Source policy could not be confirmed.",
+    "url": "https://unstop.com/internships/software-engineer-internship-visa-inc-1819764",
+    "source": "Unstop",
+    "method": "HTTP",
+    "category": "Inaccessible source",
+    "checked_at": "2026-12-23T11:39:02.168Z",
+    "final_url": "https://unstop.com/internships/software-engineer-internship-visa-inc-1819764/amp",
+    "duration_ms": 232,
+    "evidence": [
+      "robots.txt HTTP 403",
+      "Inaccessible source",
+      "Source policy could not be confirmed."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:39:02.168Z",
+        "method": "HTTP",
+        "reason": "Source policy could not be confirmed.",
+        "evidence": [
+          "robots.txt HTTP 403",
+          "Inaccessible source"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 309,
+    "sent_at": "2026-12-23T11:39:02.089717+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "No authorized hosted adapter for this URL.",
+    "url": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=191026918087&logstr=srprestapi",
+    "source": "Unsupported",
+    "method": "Source policy",
+    "category": "Inaccessible source",
+    "checked_at": "2026-12-23T11:39:02.635Z",
+    "final_url": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=191026918087&logstr=srprestapi",
+    "duration_ms": 0,
+    "evidence": [
+      "Inaccessible source",
+      "No authorized hosted adapter for this URL."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:39:02.635Z",
+        "method": "Source policy",
+        "reason": "No authorized hosted adapter for this URL.",
+        "evidence": [
+          "Inaccessible source"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 113,
+    "sent_at": "2026-12-23T11:39:02.751819+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "No authorized hosted adapter for this URL.",
+    "url": "https://in.indeed.com/job/software-developer-d006501f7a9f15a7",
+    "source": "Unsupported",
+    "method": "Source policy",
+    "category": "Inaccessible source",
+    "checked_at": "2026-12-23T11:39:03.078Z",
+    "final_url": "https://in.indeed.com/job/software-developer-d006501f7a9f15a7",
+    "duration_ms": 0,
+    "evidence": [
+      "Inaccessible source",
+      "No authorized hosted adapter for this URL."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:39:03.078Z",
+        "method": "Source policy",
+        "reason": "No authorized hosted adapter for this URL.",
+        "evidence": [
+          "Inaccessible source"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 91,
+    "sent_at": "2026-12-23T11:39:03.226060+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "No authorized hosted adapter for this URL.",
+    "url": "https://www.instahyre.com/job-507097-software-engineer-apprentice-at-bank-of-america-gurgaon-hyderabad-mumbai/",
+    "source": "Unsupported",
+    "method": "Source policy",
+    "category": "Inaccessible source",
+    "checked_at": "2026-12-23T11:39:03.525Z",
+    "final_url": "https://www.instahyre.com/job-507097-software-engineer-apprentice-at-bank-of-america-gurgaon-hyderabad-mumbai/",
+    "duration_ms": 0,
+    "evidence": [
+      "Inaccessible source",
+      "No authorized hosted adapter for this URL."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:39:03.525Z",
+        "method": "Source policy",
+        "reason": "No authorized hosted adapter for this URL.",
+        "evidence": [
+          "Inaccessible source"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 123,
+    "sent_at": "2026-12-23T11:39:03.675288+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "No authorized hosted adapter for this URL.",
+    "url": "https://www.workatastartup.com/jobs/13302",
+    "source": "Unsupported",
+    "method": "Source policy",
+    "category": "Inaccessible source",
+    "checked_at": "2026-12-23T11:39:04.016Z",
+    "final_url": "https://www.workatastartup.com/jobs/13302",
+    "duration_ms": 0,
+    "evidence": [
+      "Inaccessible source",
+      "No authorized hosted adapter for this URL."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:39:04.016Z",
+        "method": "Source policy",
+        "reason": "No authorized hosted adapter for this URL.",
+        "evidence": [
+          "Inaccessible source"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 95,
+    "sent_at": "2026-12-23T11:39:04.154123+00:00"
+  }
+]

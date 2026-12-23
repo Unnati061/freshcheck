@@ -1,0 +1,1730 @@
+[
+  {
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8945798002",
+    "final_url": "https://job-boards.greenhouse.io/discord/jobs/8945798002",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 200",
+      "Apply control available",
+      "Application form present",
+      "Listing has an application path."
+    ],
+    "title": "Account Executive, Media & Entertainment",
+    "listing_id": "8945798002",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "Apply control available",
+          "Application form present"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://job-boards.greenhouse.io/discord/jobs/8945798002",
+        "checked_at": "2026-12-23T11:34:52.366521+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:34:52.366521+00:00",
+    "duration_ms": 1703,
+    "api_status": 200,
+    "client_ms": 1704,
+    "sent_at": "2026-12-23T11:34:50.664551+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/fspco-op012325/jobs/8524868002",
+    "final_url": "https://job-boards.greenhouse.io/fspco-op012325?error=true",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 302",
+      "HTTP 200",
+      "Employer board redirected job with error=true",
+      "HTTP 404",
+      "HTTP 200",
+      "ID 8524868002 absent from all 4 published jobs",
+      "Job unavailable on its board and individual API."
+    ],
+    "title": null,
+    "listing_id": "8524868002",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Job unavailable on its board and individual API.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "Board redirect + public ATS",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 302",
+          "HTTP 200"
+        ],
+        "reason": "Redirected to a general careers page.",
+        "final_url": "https://job-boards.greenhouse.io/fspco-op012325?error=true",
+        "checked_at": "2026-12-23T11:34:57.522369+00:00"
+      },
+      {
+        "method": "Board redirect + public ATS",
+        "evidence": [
+          "Employer board redirected job with error=true",
+          "HTTP 404",
+          "HTTP 200",
+          "ID 8524868002 absent from all 4 published jobs"
+        ],
+        "reason": "Job unavailable on its board and individual API.",
+        "final_url": "https://boards-api.greenhouse.io/v1/boards/fspco-op012325/jobs",
+        "mime": "application/json",
+        "checked_at": "2026-12-23T11:34:57.522369+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:34:57.522369+00:00",
+    "duration_ms": 4797,
+    "api_status": 200,
+    "client_ms": 4804,
+    "sent_at": "2026-12-23T11:34:52.720771+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/veeva/9ac55b31-df46-4acb-b305-2c0b7ed56027",
+    "final_url": "https://jobs.lever.co/veeva/9ac55b31-df46-4acb-b305-2c0b7ed56027",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Veeva Systems",
+      "Location \u00b7 New Jersey - Lyndhurst",
+      "Apply control available",
+      "Listing has an application path."
+    ],
+    "title": "Account Director",
+    "listing_id": "9ac55b31-df46-4acb-b305-2c0b7ed56027",
+    "company": "Veeva Systems",
+    "location": "New Jersey - Lyndhurst",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Veeva Systems",
+          "Location \u00b7 New Jersey - Lyndhurst",
+          "Apply control available"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://jobs.lever.co/veeva/9ac55b31-df46-4acb-b305-2c0b7ed56027",
+        "checked_at": "2026-12-23T11:34:59.465563+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:34:59.465563+00:00",
+    "duration_ms": 1578,
+    "api_status": 200,
+    "client_ms": 1591,
+    "sent_at": "2026-12-23T11:34:57.877321+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/waabi/ad3c77da-5607-4c4f-8784-8407478cbace",
+    "final_url": "https://jobs.lever.co/waabi/ad3c77da-5607-4c4f-8784-8407478cbace",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "listing_id": "ad3c77da-5607-4c4f-8784-8407478cbace",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.lever.co/waabi/ad3c77da-5607-4c4f-8784-8407478cbace",
+        "checked_at": "2026-12-23T11:35:01.759926+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:01.759926+00:00",
+    "duration_ms": 1188,
+    "api_status": 200,
+    "client_ms": 1193,
+    "sent_at": "2026-12-23T11:35:00.569220+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b",
+    "final_url": "https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 London",
+      "Requisition \u00b7 a6f959cb-1076-40d5-bfd1-7293cc77826b",
+      "Listing Id \u00b7 a6f959cb-1076-40d5-bfd1-7293cc77826b",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 London, UK",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 London",
+      "Requisition \u00b7 a6f959cb-1076-40d5-bfd1-7293cc77826b",
+      "Listing Id \u00b7 a6f959cb-1076-40d5-bfd1-7293cc77826b",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 London, UK",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "Published job and application route match."
+    ],
+    "title": "Paid Growth Lead, International",
+    "company": "Ramp",
+    "location": "London, UK",
+    "requisition": "a6f959cb-1076-40d5-bfd1-7293cc77826b",
+    "listing_id": "a6f959cb-1076-40d5-bfd1-7293cc77826b",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Published job and application route match.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "Application destination",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 London",
+          "Requisition \u00b7 a6f959cb-1076-40d5-bfd1-7293cc77826b",
+          "Listing Id \u00b7 a6f959cb-1076-40d5-bfd1-7293cc77826b",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 London, UK",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "reason": "Publisher lists this exact opening.",
+        "final_url": "https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b",
+        "checked_at": "2026-12-23T11:35:05.982627+00:00"
+      },
+      {
+        "method": "Application destination",
+        "url": "https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b/application",
+        "title": "Paid Growth Lead, International",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 London",
+          "Requisition \u00b7 a6f959cb-1076-40d5-bfd1-7293cc77826b",
+          "Listing Id \u00b7 a6f959cb-1076-40d5-bfd1-7293cc77826b",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 London, UK",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "final_url": "https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b/application",
+        "mime": "text/html",
+        "fallback": false,
+        "company": "Ramp",
+        "location": "London, UK",
+        "requisition": "a6f959cb-1076-40d5-bfd1-7293cc77826b",
+        "listing_id": "a6f959cb-1076-40d5-bfd1-7293cc77826b",
+        "reason": "Published job and application route match.",
+        "checked_at": "2026-12-23T11:35:05.982627+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:05.982627+00:00",
+    "duration_ms": 3109,
+    "api_status": 200,
+    "client_ms": 3121,
+    "sent_at": "2026-12-23T11:35:02.864034+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/pear/2e402180-023c-4c4a-87bf-a14cfe96be26",
+    "final_url": "https://jobs.ashbyhq.com/pear/2e402180-023c-4c4a-87bf-a14cfe96be26",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.ashbyhq.com/pear/2e402180-023c-4c4a-87bf-a14cfe96be26",
+        "checked_at": "2026-12-23T11:35:07.473510+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:07.473510+00:00",
+    "duration_ms": 1140,
+    "api_status": 200,
+    "client_ms": 1138,
+    "sent_at": "2026-12-23T11:35:06.338287+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8942144002",
+    "final_url": "https://job-boards.greenhouse.io/discord/jobs/8942144002",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 200",
+      "Apply control available",
+      "Application form present",
+      "Listing has an application path."
+    ],
+    "title": "Data Engineer",
+    "listing_id": "8942144002",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "Apply control available",
+          "Application form present"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://job-boards.greenhouse.io/discord/jobs/8942144002",
+        "checked_at": "2026-12-23T11:35:09.470329+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:09.470329+00:00",
+    "duration_ms": 1640,
+    "api_status": 200,
+    "client_ms": 1643,
+    "sent_at": "2026-12-23T11:35:07.829995+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/darkwolfsolutions/jobs/7714939003",
+    "final_url": "https://job-boards.greenhouse.io/darkwolfsolutions?error=true",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 302",
+      "HTTP 200",
+      "Employer board redirected job with error=true",
+      "HTTP 404",
+      "HTTP 200",
+      "ID 7714939003 absent from all 27 published jobs",
+      "Job unavailable on its board and individual API."
+    ],
+    "title": null,
+    "listing_id": "7714939003",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Job unavailable on its board and individual API.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "Board redirect + public ATS",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 302",
+          "HTTP 200"
+        ],
+        "reason": "Redirected to a general careers page.",
+        "final_url": "https://job-boards.greenhouse.io/darkwolfsolutions?error=true",
+        "checked_at": "2026-12-23T11:35:14.829211+00:00"
+      },
+      {
+        "method": "Board redirect + public ATS",
+        "evidence": [
+          "Employer board redirected job with error=true",
+          "HTTP 404",
+          "HTTP 200",
+          "ID 7714939003 absent from all 27 published jobs"
+        ],
+        "reason": "Job unavailable on its board and individual API.",
+        "final_url": "https://boards-api.greenhouse.io/v1/boards/darkwolfsolutions/jobs",
+        "mime": "application/json",
+        "checked_at": "2026-12-23T11:35:14.829211+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:14.829211+00:00",
+    "duration_ms": 5016,
+    "api_status": 200,
+    "client_ms": 5006,
+    "sent_at": "2026-12-23T11:35:09.825758+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/veeva/e9ce0011-8df8-4d86-aeaf-658ba48122be",
+    "final_url": "https://jobs.lever.co/veeva/e9ce0011-8df8-4d86-aeaf-658ba48122be",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Veeva Systems",
+      "Location \u00b7 Germany - Berlin",
+      "Apply control available",
+      "Listing has an application path."
+    ],
+    "title": "Associate Technical Consultant - Entry-Level Consulting",
+    "listing_id": "e9ce0011-8df8-4d86-aeaf-658ba48122be",
+    "company": "Veeva Systems",
+    "location": "Germany - Berlin",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Veeva Systems",
+          "Location \u00b7 Germany - Berlin",
+          "Apply control available"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://jobs.lever.co/veeva/e9ce0011-8df8-4d86-aeaf-658ba48122be",
+        "checked_at": "2026-12-23T11:35:17.848254+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:17.848254+00:00",
+    "duration_ms": 2671,
+    "api_status": 200,
+    "client_ms": 2667,
+    "sent_at": "2026-12-23T11:35:15.183563+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/covariant/6578b4ae-8ce4-4921-9df5-6358334bb64a",
+    "final_url": "https://jobs.lever.co/covariant/6578b4ae-8ce4-4921-9df5-6358334bb64a",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "listing_id": "6578b4ae-8ce4-4921-9df5-6358334bb64a",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.lever.co/covariant/6578b4ae-8ce4-4921-9df5-6358334bb64a",
+        "checked_at": "2026-12-23T11:35:23.463698+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:23.463698+00:00",
+    "duration_ms": 4500,
+    "api_status": 200,
+    "client_ms": 4511,
+    "sent_at": "2026-12-23T11:35:18.955028+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/ramp/624cd0cc-7471-4c9a-99be-56b90809d2ce",
+    "final_url": "https://jobs.ashbyhq.com/ramp/624cd0cc-7471-4c9a-99be-56b90809d2ce",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York City",
+      "Requisition \u00b7 624cd0cc-7471-4c9a-99be-56b90809d2ce",
+      "Listing Id \u00b7 624cd0cc-7471-4c9a-99be-56b90809d2ce",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York, NY (HQ)",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York City",
+      "Requisition \u00b7 624cd0cc-7471-4c9a-99be-56b90809d2ce",
+      "Listing Id \u00b7 624cd0cc-7471-4c9a-99be-56b90809d2ce",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York, NY (HQ)",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "Published job and application route match."
+    ],
+    "title": "Technical Recruiter | Engineering ",
+    "company": "Ramp",
+    "location": "New York, NY (HQ)",
+    "requisition": "624cd0cc-7471-4c9a-99be-56b90809d2ce",
+    "listing_id": "624cd0cc-7471-4c9a-99be-56b90809d2ce",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Published job and application route match.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "Application destination",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York City",
+          "Requisition \u00b7 624cd0cc-7471-4c9a-99be-56b90809d2ce",
+          "Listing Id \u00b7 624cd0cc-7471-4c9a-99be-56b90809d2ce",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York, NY (HQ)",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "reason": "Publisher lists this exact opening.",
+        "final_url": "https://jobs.ashbyhq.com/ramp/624cd0cc-7471-4c9a-99be-56b90809d2ce",
+        "checked_at": "2026-12-23T11:35:26.924058+00:00"
+      },
+      {
+        "method": "Application destination",
+        "url": "https://jobs.ashbyhq.com/ramp/624cd0cc-7471-4c9a-99be-56b90809d2ce/application",
+        "title": "Technical Recruiter | Engineering ",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York City",
+          "Requisition \u00b7 624cd0cc-7471-4c9a-99be-56b90809d2ce",
+          "Listing Id \u00b7 624cd0cc-7471-4c9a-99be-56b90809d2ce",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York, NY (HQ)",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "final_url": "https://jobs.ashbyhq.com/ramp/624cd0cc-7471-4c9a-99be-56b90809d2ce/application",
+        "mime": "text/html",
+        "fallback": false,
+        "company": "Ramp",
+        "location": "New York, NY (HQ)",
+        "requisition": "624cd0cc-7471-4c9a-99be-56b90809d2ce",
+        "listing_id": "624cd0cc-7471-4c9a-99be-56b90809d2ce",
+        "reason": "Published job and application route match.",
+        "checked_at": "2026-12-23T11:35:26.924058+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:26.924058+00:00",
+    "duration_ms": 2360,
+    "api_status": 200,
+    "client_ms": 2357,
+    "sent_at": "2026-12-23T11:35:24.568726+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/AeroVect/305cb89e-4452-40a3-82c0-86a2fff51d02",
+    "final_url": "https://jobs.ashbyhq.com/AeroVect/305cb89e-4452-40a3-82c0-86a2fff51d02",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.ashbyhq.com/AeroVect/305cb89e-4452-40a3-82c0-86a2fff51d02",
+        "checked_at": "2026-12-23T11:35:28.304049+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:28.304049+00:00",
+    "duration_ms": 1016,
+    "api_status": 200,
+    "client_ms": 1028,
+    "sent_at": "2026-12-23T11:35:27.278217+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8649856002",
+    "final_url": "https://job-boards.greenhouse.io/discord/jobs/8649856002",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 200",
+      "Apply control available",
+      "Application form present",
+      "Listing has an application path."
+    ],
+    "title": "Engineering Manager, Platform Security",
+    "listing_id": "8649856002",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "Apply control available",
+          "Application form present"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://job-boards.greenhouse.io/discord/jobs/8649856002",
+        "checked_at": "2026-12-23T11:35:30.254161+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:30.254161+00:00",
+    "duration_ms": 1594,
+    "api_status": 200,
+    "client_ms": 1597,
+    "sent_at": "2026-12-23T11:35:28.659114+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/didi/jobs/7859576",
+    "final_url": "https://job-boards.greenhouse.io/didi?error=true",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 302",
+      "HTTP 200",
+      "Employer board redirected job with error=true",
+      "HTTP 404",
+      "HTTP 200",
+      "ID 7859576 absent from all 10 published jobs",
+      "Job unavailable on its board and individual API."
+    ],
+    "title": null,
+    "listing_id": "7859576",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Job unavailable on its board and individual API.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "Board redirect + public ATS",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 302",
+          "HTTP 200"
+        ],
+        "reason": "Redirected to a general careers page.",
+        "final_url": "https://job-boards.greenhouse.io/didi?error=true",
+        "checked_at": "2026-12-23T11:35:35.001131+00:00"
+      },
+      {
+        "method": "Board redirect + public ATS",
+        "evidence": [
+          "Employer board redirected job with error=true",
+          "HTTP 404",
+          "HTTP 200",
+          "ID 7859576 absent from all 10 published jobs"
+        ],
+        "reason": "Job unavailable on its board and individual API.",
+        "final_url": "https://boards-api.greenhouse.io/v1/boards/didi/jobs",
+        "mime": "application/json",
+        "checked_at": "2026-12-23T11:35:35.001131+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:35.001131+00:00",
+    "duration_ms": 4391,
+    "api_status": 200,
+    "client_ms": 4396,
+    "sent_at": "2026-12-23T11:35:30.609159+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/veeva/60dee690-248c-4635-8995-eb6061ff97b1",
+    "final_url": "https://jobs.lever.co/veeva/60dee690-248c-4635-8995-eb6061ff97b1",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Veeva Systems",
+      "Location \u00b7 China - Beijing",
+      "Apply control available",
+      "Listing has an application path."
+    ],
+    "title": "Director - Medtech Strategy - China",
+    "listing_id": "60dee690-248c-4635-8995-eb6061ff97b1",
+    "company": "Veeva Systems",
+    "location": "China - Beijing",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Veeva Systems",
+          "Location \u00b7 China - Beijing",
+          "Apply control available"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://jobs.lever.co/veeva/60dee690-248c-4635-8995-eb6061ff97b1",
+        "checked_at": "2026-12-23T11:35:38.133376+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:38.133376+00:00",
+    "duration_ms": 2766,
+    "api_status": 200,
+    "client_ms": 2777,
+    "sent_at": "2026-12-23T11:35:35.359222+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/klue/b88e45c3-c067-410b-a7d3-ca23142b9bef",
+    "final_url": "https://jobs.lever.co/klue/b88e45c3-c067-410b-a7d3-ca23142b9bef",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "listing_id": "b88e45c3-c067-410b-a7d3-ca23142b9bef",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.lever.co/klue/b88e45c3-c067-410b-a7d3-ca23142b9bef",
+        "checked_at": "2026-12-23T11:35:46.893412+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:46.893412+00:00",
+    "duration_ms": 7656,
+    "api_status": 200,
+    "client_ms": 7657,
+    "sent_at": "2026-12-23T11:35:39.238501+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/ramp/a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+    "final_url": "https://jobs.ashbyhq.com/ramp/a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York City",
+      "Requisition \u00b7 a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+      "Listing Id \u00b7 a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York, NY (HQ)",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York City",
+      "Requisition \u00b7 a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+      "Listing Id \u00b7 a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York, NY (HQ)",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "Published job and application route match."
+    ],
+    "title": "HRIS Analyst (Workday)",
+    "company": "Ramp",
+    "location": "New York, NY (HQ)",
+    "requisition": "a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+    "listing_id": "a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Published job and application route match.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "Application destination",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York City",
+          "Requisition \u00b7 a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+          "Listing Id \u00b7 a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York, NY (HQ)",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "reason": "Publisher lists this exact opening.",
+        "final_url": "https://jobs.ashbyhq.com/ramp/a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+        "checked_at": "2026-12-23T11:35:50.478101+00:00"
+      },
+      {
+        "method": "Application destination",
+        "url": "https://jobs.ashbyhq.com/ramp/a11f7720-f3a8-4e86-9cc6-562bb11420b2/application",
+        "title": "HRIS Analyst (Workday)",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York City",
+          "Requisition \u00b7 a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+          "Listing Id \u00b7 a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York, NY (HQ)",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "final_url": "https://jobs.ashbyhq.com/ramp/a11f7720-f3a8-4e86-9cc6-562bb11420b2/application",
+        "mime": "text/html",
+        "fallback": false,
+        "company": "Ramp",
+        "location": "New York, NY (HQ)",
+        "requisition": "a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+        "listing_id": "a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+        "reason": "Published job and application route match.",
+        "checked_at": "2026-12-23T11:35:50.478101+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:50.478101+00:00",
+    "duration_ms": 2468,
+    "api_status": 200,
+    "client_ms": 2482,
+    "sent_at": "2026-12-23T11:35:47.998116+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/Bizly/adcd027f-ead4-4f59-a73f-42af31cd592a",
+    "final_url": "https://jobs.ashbyhq.com/Bizly/adcd027f-ead4-4f59-a73f-42af31cd592a",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.ashbyhq.com/Bizly/adcd027f-ead4-4f59-a73f-42af31cd592a",
+        "checked_at": "2026-12-23T11:35:52.207616+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:52.207616+00:00",
+    "duration_ms": 1375,
+    "api_status": 200,
+    "client_ms": 1377,
+    "sent_at": "2026-12-23T11:35:50.833568+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8970856002",
+    "final_url": "https://job-boards.greenhouse.io/discord/jobs/8970856002",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 200",
+      "Apply control available",
+      "Application form present",
+      "Listing has an application path."
+    ],
+    "title": "Senior Litigation Counsel",
+    "listing_id": "8970856002",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "Apply control available",
+          "Application form present"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://job-boards.greenhouse.io/discord/jobs/8970856002",
+        "checked_at": "2026-12-23T11:35:54.410101+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:54.410101+00:00",
+    "duration_ms": 1844,
+    "api_status": 200,
+    "client_ms": 1847,
+    "sent_at": "2026-12-23T11:35:52.565609+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/integra/jobs/5134592008",
+    "final_url": "https://job-boards.greenhouse.io/integra?error=true",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 302",
+      "HTTP 200",
+      "Employer board redirected job with error=true",
+      "HTTP 404",
+      "HTTP 200",
+      "ID 5134592008 absent from all 12 published jobs",
+      "Job unavailable on its board and individual API."
+    ],
+    "title": null,
+    "listing_id": "5134592008",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Job unavailable on its board and individual API.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "Board redirect + public ATS",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 302",
+          "HTTP 200"
+        ],
+        "reason": "Redirected to a general careers page.",
+        "final_url": "https://job-boards.greenhouse.io/integra?error=true",
+        "checked_at": "2026-12-23T11:35:59.218764+00:00"
+      },
+      {
+        "method": "Board redirect + public ATS",
+        "evidence": [
+          "Employer board redirected job with error=true",
+          "HTTP 404",
+          "HTTP 200",
+          "ID 5134592008 absent from all 12 published jobs"
+        ],
+        "reason": "Job unavailable on its board and individual API.",
+        "final_url": "https://boards-api.greenhouse.io/v1/boards/integra/jobs",
+        "mime": "application/json",
+        "checked_at": "2026-12-23T11:35:59.218764+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:35:59.218764+00:00",
+    "duration_ms": 4453,
+    "api_status": 200,
+    "client_ms": 4455,
+    "sent_at": "2026-12-23T11:35:54.766416+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/veeva/bf0d1b6b-54cc-4144-9dbd-f6486c848109",
+    "final_url": "https://jobs.lever.co/veeva/bf0d1b6b-54cc-4144-9dbd-f6486c848109",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Veeva Systems",
+      "Location \u00b7 New York - New York City",
+      "Apply control available",
+      "Listing has an application path."
+    ],
+    "title": "Master Class - Business Consultant - Life Sciences Consulting",
+    "listing_id": "bf0d1b6b-54cc-4144-9dbd-f6486c848109",
+    "company": "Veeva Systems",
+    "location": "New York - New York City",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Veeva Systems",
+          "Location \u00b7 New York - New York City",
+          "Apply control available"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://jobs.lever.co/veeva/bf0d1b6b-54cc-4144-9dbd-f6486c848109",
+        "checked_at": "2026-12-23T11:36:06.482271+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:36:06.482271+00:00",
+    "duration_ms": 6890,
+    "api_status": 200,
+    "client_ms": 6911,
+    "sent_at": "2026-12-23T11:35:59.573952+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/lendbuzz/20680ca7-89fb-4fb4-9b5c-c0e3ab78deff",
+    "final_url": "https://jobs.lever.co/lendbuzz/20680ca7-89fb-4fb4-9b5c-c0e3ab78deff",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "listing_id": "20680ca7-89fb-4fb4-9b5c-c0e3ab78deff",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.lever.co/lendbuzz/20680ca7-89fb-4fb4-9b5c-c0e3ab78deff",
+        "checked_at": "2026-12-23T11:36:09.679455+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:36:09.679455+00:00",
+    "duration_ms": 2094,
+    "api_status": 200,
+    "client_ms": 2094,
+    "sent_at": "2026-12-23T11:36:07.588554+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/ramp/f1ebd439-56ed-4d12-a8fd-979c74604eca",
+    "final_url": "https://jobs.ashbyhq.com/ramp/f1ebd439-56ed-4d12-a8fd-979c74604eca",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York City",
+      "Requisition \u00b7 f1ebd439-56ed-4d12-a8fd-979c74604eca",
+      "Listing Id \u00b7 f1ebd439-56ed-4d12-a8fd-979c74604eca",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York, NY (HQ)",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York City",
+      "Requisition \u00b7 f1ebd439-56ed-4d12-a8fd-979c74604eca",
+      "Listing Id \u00b7 f1ebd439-56ed-4d12-a8fd-979c74604eca",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York, NY (HQ)",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "Published job and application route match."
+    ],
+    "title": "Manager, Sales Development | Commercial",
+    "company": "Ramp",
+    "location": "New York, NY (HQ)",
+    "requisition": "f1ebd439-56ed-4d12-a8fd-979c74604eca",
+    "listing_id": "f1ebd439-56ed-4d12-a8fd-979c74604eca",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Published job and application route match.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "Application destination",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York City",
+          "Requisition \u00b7 f1ebd439-56ed-4d12-a8fd-979c74604eca",
+          "Listing Id \u00b7 f1ebd439-56ed-4d12-a8fd-979c74604eca",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York, NY (HQ)",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "reason": "Publisher lists this exact opening.",
+        "final_url": "https://jobs.ashbyhq.com/ramp/f1ebd439-56ed-4d12-a8fd-979c74604eca",
+        "checked_at": "2026-12-23T11:36:13.832811+00:00"
+      },
+      {
+        "method": "Application destination",
+        "url": "https://jobs.ashbyhq.com/ramp/f1ebd439-56ed-4d12-a8fd-979c74604eca/application",
+        "title": "Manager, Sales Development | Commercial",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York City",
+          "Requisition \u00b7 f1ebd439-56ed-4d12-a8fd-979c74604eca",
+          "Listing Id \u00b7 f1ebd439-56ed-4d12-a8fd-979c74604eca",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York, NY (HQ)",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "final_url": "https://jobs.ashbyhq.com/ramp/f1ebd439-56ed-4d12-a8fd-979c74604eca/application",
+        "mime": "text/html",
+        "fallback": false,
+        "company": "Ramp",
+        "location": "New York, NY (HQ)",
+        "requisition": "f1ebd439-56ed-4d12-a8fd-979c74604eca",
+        "listing_id": "f1ebd439-56ed-4d12-a8fd-979c74604eca",
+        "reason": "Published job and application route match.",
+        "checked_at": "2026-12-23T11:36:13.832811+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:36:13.832811+00:00",
+    "duration_ms": 3047,
+    "api_status": 200,
+    "client_ms": 3048,
+    "sent_at": "2026-12-23T11:36:10.787682+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/patreon/2aff03b3-c9be-4590-968c-8439c090c2f2",
+    "final_url": "https://jobs.ashbyhq.com/patreon/2aff03b3-c9be-4590-968c-8439c090c2f2",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.ashbyhq.com/patreon/2aff03b3-c9be-4590-968c-8439c090c2f2",
+        "checked_at": "2026-12-23T11:36:15.979380+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:36:15.979380+00:00",
+    "duration_ms": 1781,
+    "api_status": 200,
+    "client_ms": 1783,
+    "sent_at": "2026-12-23T11:36:14.198166+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8907804002",
+    "final_url": "https://job-boards.greenhouse.io/discord/jobs/8907804002",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 200",
+      "Apply control available",
+      "Application form present",
+      "Listing has an application path."
+    ],
+    "title": "Senior Manager, Global Indirect Tax",
+    "listing_id": "8907804002",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "Apply control available",
+          "Application form present"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://job-boards.greenhouse.io/discord/jobs/8907804002",
+        "checked_at": "2026-12-23T11:36:17.920570+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:36:17.920570+00:00",
+    "duration_ms": 1594,
+    "api_status": 200,
+    "client_ms": 1588,
+    "sent_at": "2026-12-23T11:36:16.334800+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/integrainterns/jobs/5134523008",
+    "final_url": "https://job-boards.greenhouse.io/integrainterns?error=true",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 302",
+      "HTTP 200",
+      "Employer board redirected job with error=true",
+      "HTTP 404",
+      "HTTP 200",
+      "ID 5134523008 absent from all 7 published jobs",
+      "Job unavailable on its board and individual API."
+    ],
+    "title": null,
+    "listing_id": "5134523008",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Job unavailable on its board and individual API.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "Board redirect + public ATS",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 302",
+          "HTTP 200"
+        ],
+        "reason": "Redirected to a general careers page.",
+        "final_url": "https://job-boards.greenhouse.io/integrainterns?error=true",
+        "checked_at": "2026-12-23T11:36:22.901898+00:00"
+      },
+      {
+        "method": "Board redirect + public ATS",
+        "evidence": [
+          "Employer board redirected job with error=true",
+          "HTTP 404",
+          "HTTP 200",
+          "ID 5134523008 absent from all 7 published jobs"
+        ],
+        "reason": "Job unavailable on its board and individual API.",
+        "final_url": "https://boards-api.greenhouse.io/v1/boards/integrainterns/jobs",
+        "mime": "application/json",
+        "checked_at": "2026-12-23T11:36:22.901898+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:36:22.901898+00:00",
+    "duration_ms": 4625,
+    "api_status": 200,
+    "client_ms": 4629,
+    "sent_at": "2026-12-23T11:36:18.275927+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/veeva/1d0dc58c-05db-43df-aac1-72d32f85d2fc",
+    "final_url": "https://jobs.lever.co/veeva/1d0dc58c-05db-43df-aac1-72d32f85d2fc",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Veeva Systems",
+      "Location \u00b7 Portugal - Lisbon",
+      "Apply control available",
+      "Listing has an application path."
+    ],
+    "title": "QA Engineer for Mobile (Remote)",
+    "listing_id": "1d0dc58c-05db-43df-aac1-72d32f85d2fc",
+    "company": "Veeva Systems",
+    "location": "Portugal - Lisbon",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Veeva Systems",
+          "Location \u00b7 Portugal - Lisbon",
+          "Apply control available"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://jobs.lever.co/veeva/1d0dc58c-05db-43df-aac1-72d32f85d2fc",
+        "checked_at": "2026-12-23T11:36:25.057786+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:36:25.057786+00:00",
+    "duration_ms": 1797,
+    "api_status": 200,
+    "client_ms": 1801,
+    "sent_at": "2026-12-23T11:36:23.259177+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/nimblerx/f1b1c7ab-60f4-4051-93ea-d2dbba1cee9c",
+    "final_url": "https://jobs.lever.co/nimblerx/f1b1c7ab-60f4-4051-93ea-d2dbba1cee9c",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "listing_id": "f1b1c7ab-60f4-4051-93ea-d2dbba1cee9c",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.lever.co/nimblerx/f1b1c7ab-60f4-4051-93ea-d2dbba1cee9c",
+        "checked_at": "2026-12-23T11:36:28.564082+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:36:28.564082+00:00",
+    "duration_ms": 2406,
+    "api_status": 200,
+    "client_ms": 2404,
+    "sent_at": "2026-12-23T11:36:26.162563+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/ramp/e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+    "final_url": "https://jobs.ashbyhq.com/ramp/e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York City",
+      "Requisition \u00b7 e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+      "Listing Id \u00b7 e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York, NY (HQ)",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York City",
+      "Requisition \u00b7 e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+      "Listing Id \u00b7 e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+      "Company \u00b7 Ramp",
+      "Location \u00b7 New York, NY (HQ)",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "Published job and application route match."
+    ],
+    "title": "Product Operations | General Builder (All Levels)",
+    "company": "Ramp",
+    "location": "New York, NY (HQ)",
+    "requisition": "e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+    "listing_id": "e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Published job and application route match.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "Application destination",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York City",
+          "Requisition \u00b7 e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+          "Listing Id \u00b7 e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York, NY (HQ)",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "reason": "Publisher lists this exact opening.",
+        "final_url": "https://jobs.ashbyhq.com/ramp/e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+        "checked_at": "2026-12-23T11:36:32.775501+00:00"
+      },
+      {
+        "method": "Application destination",
+        "url": "https://jobs.ashbyhq.com/ramp/e0cca3aa-24f7-46ca-9493-9984a7ae2285/application",
+        "title": "Product Operations | General Builder (All Levels)",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York City",
+          "Requisition \u00b7 e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+          "Listing Id \u00b7 e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+          "Company \u00b7 Ramp",
+          "Location \u00b7 New York, NY (HQ)",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "final_url": "https://jobs.ashbyhq.com/ramp/e0cca3aa-24f7-46ca-9493-9984a7ae2285/application",
+        "mime": "text/html",
+        "fallback": false,
+        "company": "Ramp",
+        "location": "New York, NY (HQ)",
+        "requisition": "e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+        "listing_id": "e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+        "reason": "Published job and application route match.",
+        "checked_at": "2026-12-23T11:36:32.775501+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:36:32.775501+00:00",
+    "duration_ms": 3093,
+    "api_status": 200,
+    "client_ms": 3104,
+    "sent_at": "2026-12-23T11:36:29.673759+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/GPTZero/e1f12af2-d017-4fca-a9af-99431d989d53",
+    "final_url": "https://jobs.ashbyhq.com/GPTZero/e1f12af2-d017-4fca-a9af-99431d989d53",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.ashbyhq.com/GPTZero/e1f12af2-d017-4fca-a9af-99431d989d53",
+        "checked_at": "2026-12-23T11:36:34.478952+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:36:34.478952+00:00",
+    "duration_ms": 1343,
+    "api_status": 200,
+    "client_ms": 1348,
+    "sent_at": "2026-12-23T11:36:33.133262+00:00"
+  },
+  {
+    "url": "https://unstop.com/internships/software-engineer-internship-visa-inc-1819764",
+    "final_url": null,
+    "source": "Unstop",
+    "evidence": [
+      "Could not verify robots policy (HTTP 403). Listing not requested.",
+      "Inaccessible source"
+    ],
+    "title": null,
+    "status": "Unverified",
+    "category": "Inaccessible source",
+    "reason": "Could not verify robots policy (HTTP 403). Listing not requested.",
+    "cached": false,
+    "decision": "Deprioritize",
+    "method": "URL and policy check",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "URL and policy check",
+        "evidence": [],
+        "reason": "Could not verify robots policy (HTTP 403). Listing not requested.",
+        "checked_at": "2026-12-23T11:32:36.411673+00:00"
+      },
+      {
+        "method": "URL and policy check",
+        "evidence": [],
+        "reason": "Could not verify robots policy (HTTP 403). Listing not requested.",
+        "checked_at": "2026-12-23T11:36:37.097160+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:36:37.097160+00:00",
+    "duration_ms": 2265,
+    "api_status": 200,
+    "client_ms": 2261,
+    "sent_at": "2026-12-23T11:36:34.838746+00:00"
+  },
+  {
+    "url": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=191026918087&logstr=srprestapi",
+    "final_url": null,
+    "source": "Naukri",
+    "evidence": [
+      "Naukri reference 191026918087 \u00b7 application link",
+      "Naukri reference 191026918087",
+      "Exa \u00b7 searched \u00b7 5 results",
+      "Purili \u00b7 searched \u00b7 0 results",
+      "No unique employer posting linked to this listing ID.",
+      "Naukri requires a public job description link (/job-listings-\u2026). Application actions are never requested. No unique employer posting linked to this listing ID.",
+      "Inaccessible source"
+    ],
+    "title": null,
+    "listing_id": "191026918087",
+    "status": "Unverified",
+    "category": "Inaccessible source",
+    "reason": "Naukri requires a public job description link (/job-listings-\u2026). Application actions are never requested. No unique employer posting linked to this listing ID.",
+    "cached": false,
+    "decision": "Deprioritize",
+    "method": "Cross-check",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "URL and policy check",
+        "evidence": [
+          "Naukri reference 191026918087 \u00b7 application link"
+        ],
+        "reason": "Naukri requires a public job description link (/job-listings-\u2026). Application actions are never requested.",
+        "checked_at": "2026-12-23T11:32:40.720952+00:00"
+      },
+      {
+        "method": "Cross-check",
+        "evidence": [
+          "Naukri reference 191026918087",
+          "Exa \u00b7 searched \u00b7 5 results",
+          "Purili \u00b7 searched \u00b7 0 results",
+          "No unique employer posting linked to this listing ID."
+        ],
+        "reason": "No unique employer posting linked to this listing ID.",
+        "checked_at": "2026-12-23T11:32:40.720952+00:00"
+      },
+      {
+        "method": "URL and policy check",
+        "evidence": [
+          "Naukri reference 191026918087 \u00b7 application link"
+        ],
+        "reason": "Naukri requires a public job description link (/job-listings-\u2026). Application actions are never requested.",
+        "checked_at": "2026-12-23T11:36:43.635948+00:00"
+      },
+      {
+        "method": "Cross-check",
+        "evidence": [
+          "Naukri reference 191026918087",
+          "Exa \u00b7 searched \u00b7 5 results",
+          "Purili \u00b7 searched \u00b7 0 results",
+          "No unique employer posting linked to this listing ID."
+        ],
+        "reason": "No unique employer posting linked to this listing ID.",
+        "checked_at": "2026-12-23T11:36:43.635948+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:36:43.635948+00:00",
+    "duration_ms": 6187,
+    "api_status": 200,
+    "client_ms": 6183,
+    "sent_at": "2026-12-23T11:36:37.455792+00:00"
+  },
+  {
+    "url": "https://in.indeed.com/job/software-developer-d006501f7a9f15a7",
+    "final_url": null,
+    "source": "Indeed",
+    "evidence": [
+      "Indeed reference d006501f7a9f15a7",
+      "Exa \u00b7 rate limited",
+      "Purili \u00b7 searched \u00b7 0 results",
+      "No unique employer posting linked to this listing ID.",
+      "Indeed India restricts automated checks on /job/ links. Use the employer\u2019s posting if available. No unique employer posting linked to this listing ID.",
+      "Inaccessible source"
+    ],
+    "title": null,
+    "listing_id": "d006501f7a9f15a7",
+    "status": "Unverified",
+    "category": "Inaccessible source",
+    "reason": "Indeed India restricts automated checks on /job/ links. Use the employer\u2019s posting if available. No unique employer posting linked to this listing ID.",
+    "cached": false,
+    "decision": "Deprioritize",
+    "method": "Cross-check",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "URL and policy check",
+        "evidence": [],
+        "reason": "Indeed India restricts automated checks on /job/ links. Use the employer\u2019s posting if available.",
+        "checked_at": "2026-12-23T11:32:45.258154+00:00"
+      },
+      {
+        "method": "Cross-check",
+        "evidence": [
+          "Indeed reference d006501f7a9f15a7",
+          "Exa \u00b7 searched \u00b7 5 results",
+          "Purili \u00b7 searched \u00b7 0 results",
+          "No unique employer posting linked to this listing ID."
+        ],
+        "reason": "No unique employer posting linked to this listing ID.",
+        "checked_at": "2026-12-23T11:32:45.258154+00:00"
+      },
+      {
+        "method": "URL and policy check",
+        "evidence": [],
+        "reason": "Indeed India restricts automated checks on /job/ links. Use the employer\u2019s posting if available.",
+        "checked_at": "2026-12-23T11:36:48.084219+00:00"
+      },
+      {
+        "method": "Cross-check",
+        "evidence": [
+          "Indeed reference d006501f7a9f15a7",
+          "Exa \u00b7 rate limited",
+          "Purili \u00b7 searched \u00b7 0 results",
+          "No unique employer posting linked to this listing ID."
+        ],
+        "reason": "No unique employer posting linked to this listing ID.",
+        "checked_at": "2026-12-23T11:36:48.084219+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:36:48.084219+00:00",
+    "duration_ms": 4094,
+    "api_status": 200,
+    "client_ms": 4094,
+    "sent_at": "2026-12-23T11:36:43.993577+00:00"
+  },
+  {
+    "url": "https://www.instahyre.com/job-507097-software-engineer-apprentice-at-bank-of-america-gurgaon-hyderabad-mumbai/",
+    "final_url": "https://www.instahyre.com/job-507097-software-engineer-apprentice-at-bank-of-america-gurgaon-hyderabad-mumbai/",
+    "source": "Instahyre",
+    "evidence": [
+      "HTTP 403",
+      "Instahyre reference 507097",
+      "Bank of America \u00b7 searched 2076 official posting URLs for software engineer apprentice",
+      "0 possible employer matches",
+      "Exa \u00b7 rate limited",
+      "Purili \u00b7 searched \u00b7 0 results",
+      "No unique employer posting linked to this listing ID.",
+      "Instahyre denied access (HTTP 403). Try the employer\u2019s public job page. No unique employer posting linked to this listing ID.",
+      "Inaccessible source"
+    ],
+    "title": null,
+    "listing_id": "507097",
+    "status": "Unverified",
+    "category": "Inaccessible source",
+    "reason": "Instahyre denied access (HTTP 403). Try the employer\u2019s public job page. No unique employer posting linked to this listing ID.",
+    "cached": false,
+    "decision": "Deprioritize",
+    "method": "Cross-check",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 403"
+        ],
+        "reason": "Instahyre denied access (HTTP 403). Try the employer\u2019s public job page.",
+        "final_url": "https://www.instahyre.com/job-507097-software-engineer-apprentice-at-bank-of-america-gurgaon-hyderabad-mumbai/",
+        "checked_at": "2026-12-23T11:32:55.972071+00:00"
+      },
+      {
+        "method": "Cross-check",
+        "evidence": [
+          "Instahyre reference 507097",
+          "HTTP 200",
+          "Bank of America \u00b7 searched 2076 official posting URLs for software engineer apprentice",
+          "0 possible employer matches",
+          "Exa \u00b7 searched \u00b7 5 results",
+          "Purili \u00b7 searched \u00b7 0 results",
+          "No unique employer posting linked to this listing ID."
+        ],
+        "final_url": "https://careers.bankofamerica.com/sitemap_main.xml",
+        "mime": "application/xml",
+        "reason": "No unique employer posting linked to this listing ID.",
+        "checked_at": "2026-12-23T11:32:55.972071+00:00"
+      },
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 403"
+        ],
+        "reason": "Instahyre denied access (HTTP 403). Try the employer\u2019s public job page.",
+        "final_url": "https://www.instahyre.com/job-507097-software-engineer-apprentice-at-bank-of-america-gurgaon-hyderabad-mumbai/",
+        "checked_at": "2026-12-23T11:36:51.301431+00:00"
+      },
+      {
+        "method": "Cross-check",
+        "evidence": [
+          "Instahyre reference 507097",
+          "Bank of America \u00b7 searched 2076 official posting URLs for software engineer apprentice",
+          "0 possible employer matches",
+          "Exa \u00b7 rate limited",
+          "Purili \u00b7 searched \u00b7 0 results",
+          "No unique employer posting linked to this listing ID."
+        ],
+        "reason": "No unique employer posting linked to this listing ID.",
+        "checked_at": "2026-12-23T11:36:51.301431+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:36:51.301431+00:00",
+    "duration_ms": 2860,
+    "api_status": 200,
+    "client_ms": 2859,
+    "sent_at": "2026-12-23T11:36:48.444887+00:00"
+  },
+  {
+    "url": "https://www.workatastartup.com/jobs/13302",
+    "final_url": null,
+    "source": "Work at a Startup",
+    "evidence": [
+      "Source needs permission for automated checks.",
+      "Inaccessible source"
+    ],
+    "title": null,
+    "listing_id": "13302",
+    "status": "Unverified",
+    "category": "Inaccessible source",
+    "reason": "Source needs permission for automated checks.",
+    "cached": false,
+    "decision": "Deprioritize",
+    "method": "URL and policy check",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "URL and policy check",
+        "evidence": [],
+        "reason": "Source needs permission for automated checks.",
+        "checked_at": "2026-12-23T11:32:57.128624+00:00"
+      },
+      {
+        "method": "URL and policy check",
+        "evidence": [],
+        "reason": "Source needs permission for automated checks.",
+        "checked_at": "2026-12-23T11:36:52.449299+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:36:52.449299+00:00",
+    "duration_ms": 797,
+    "api_status": 200,
+    "client_ms": 793,
+    "sent_at": "2026-12-23T11:36:51.659471+00:00"
+  }
+]

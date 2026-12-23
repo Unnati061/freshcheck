@@ -1,0 +1,372 @@
+[
+  {
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8945798002",
+    "source": "Greenhouse",
+    "company": "discord",
+    "title": "Account Executive, Media & Entertainment",
+    "group": "supported",
+    "expected": "Active",
+    "evidence": "Public board and individual job ID with 13 application questions.",
+    "reviewed": "2026-12-23T11:34:09.917637+00:00",
+    "publisher": "https://boards-api.greenhouse.io/v1/boards/discord/jobs"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/fspco-op012325/jobs/8524868002",
+    "source": "Greenhouse",
+    "company": "Flagship Pioneering",
+    "title": "Pioneering Intelligence Machine Learning Co-Op",
+    "group": "supported",
+    "expected": "Expired",
+    "evidence": "Archived posting. 302 with error=true. Job API 404 and ID missing from 4 public openings.",
+    "reviewed": "2026-12-23T11:33:50.667823+00:00",
+    "archive": "old3"
+  },
+  {
+    "url": "https://jobs.lever.co/veeva/9ac55b31-df46-4acb-b305-2c0b7ed56027",
+    "source": "Lever",
+    "company": "veeva",
+    "title": "Account Director",
+    "group": "supported",
+    "expected": "Active",
+    "evidence": "Public posting with application path https://jobs.lever.co/veeva/9ac55b31-df46-4acb-b305-2c0b7ed56027/apply",
+    "reviewed": "2026-12-23T11:34:11.315406+00:00",
+    "publisher": "https://api.lever.co/v0/postings/veeva?mode=json"
+  },
+  {
+    "url": "https://jobs.lever.co/waabi/ad3c77da-5607-4c4f-8784-8407478cbace",
+    "source": "Lever",
+    "company": "Waabi",
+    "title": "Research Internship/Co-op",
+    "group": "supported",
+    "expected": "Expired",
+    "evidence": "Archived posting. HTTP 404 with explicit Lever posting removal notice.",
+    "reviewed": "2026-12-23T11:33:48.539114+00:00",
+    "archive": "old"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b",
+    "source": "Ashby",
+    "company": "ramp",
+    "title": "Paid Growth Lead, International",
+    "group": "supported",
+    "expected": "Active",
+    "evidence": "Public posting with application path https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b/application",
+    "reviewed": "2026-12-23T11:34:05.737040+00:00",
+    "publisher": "https://api.ashbyhq.com/posting-api/job-board/ramp"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/pear/2e402180-023c-4c4a-87bf-a14cfe96be26",
+    "source": "Ashby",
+    "company": "Pear VC",
+    "title": "Software Engineer Intern - Abstractive Health",
+    "group": "supported",
+    "expected": "Expired",
+    "evidence": "Archived posting. Direct and application routes both HTTP 404 on publisher site.",
+    "reviewed": "2026-12-23T11:33:49.843069+00:00",
+    "archive": "old"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8942144002",
+    "source": "Greenhouse",
+    "company": "discord",
+    "title": "Data Engineer",
+    "group": "supported",
+    "expected": "Active",
+    "evidence": "Public board and individual job ID with 13 application questions.",
+    "reviewed": "2026-12-23T11:34:11.826423+00:00",
+    "publisher": "https://boards-api.greenhouse.io/v1/boards/discord/jobs"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/darkwolfsolutions/jobs/7714939003",
+    "source": "Greenhouse",
+    "company": "Dark Wolf Solutions",
+    "title": "Data and AI Intern",
+    "group": "supported",
+    "expected": "Expired",
+    "evidence": "Archived posting. 302 with error=true. Job API 404 and ID missing from 27 public openings.",
+    "reviewed": "2026-12-23T11:33:55.266600+00:00",
+    "archive": "old3"
+  },
+  {
+    "url": "https://jobs.lever.co/veeva/e9ce0011-8df8-4d86-aeaf-658ba48122be",
+    "source": "Lever",
+    "company": "veeva",
+    "title": "Associate Technical Consultant - Entry-Level Consulting",
+    "group": "supported",
+    "expected": "Active",
+    "evidence": "Public posting with application path https://jobs.lever.co/veeva/e9ce0011-8df8-4d86-aeaf-658ba48122be/apply",
+    "reviewed": "2026-12-23T11:34:11.315406+00:00",
+    "publisher": "https://api.lever.co/v0/postings/veeva?mode=json"
+  },
+  {
+    "url": "https://jobs.lever.co/covariant/6578b4ae-8ce4-4921-9df5-6358334bb64a",
+    "source": "Lever",
+    "company": "Covariant",
+    "title": "Machine Learning - AI Research Internship",
+    "group": "supported",
+    "expected": "Expired",
+    "evidence": "Archived posting. HTTP 404 with explicit Lever posting removal notice.",
+    "reviewed": "2026-12-23T11:33:51.113603+00:00",
+    "archive": "old"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/ramp/624cd0cc-7471-4c9a-99be-56b90809d2ce",
+    "source": "Ashby",
+    "company": "ramp",
+    "title": "Technical Recruiter | Engineering ",
+    "group": "supported",
+    "expected": "Active",
+    "evidence": "Public posting with application path https://jobs.ashbyhq.com/ramp/624cd0cc-7471-4c9a-99be-56b90809d2ce/application",
+    "reviewed": "2026-12-23T11:34:05.738037+00:00",
+    "publisher": "https://api.ashbyhq.com/posting-api/job-board/ramp"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/AeroVect/305cb89e-4452-40a3-82c0-86a2fff51d02",
+    "source": "Ashby",
+    "company": "AeroVect",
+    "title": "Perception Intern",
+    "group": "supported",
+    "expected": "Expired",
+    "evidence": "Archived posting. Direct and application routes both HTTP 404 on publisher site.",
+    "reviewed": "2026-12-23T11:33:53.876268+00:00",
+    "archive": "old"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8649856002",
+    "source": "Greenhouse",
+    "company": "discord",
+    "title": "Engineering Manager, Platform Security",
+    "group": "supported",
+    "expected": "Active",
+    "evidence": "Public board and individual job ID with 13 application questions.",
+    "reviewed": "2026-12-23T11:34:13.400371+00:00",
+    "publisher": "https://boards-api.greenhouse.io/v1/boards/discord/jobs"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/didi/jobs/7859576",
+    "source": "Greenhouse",
+    "company": "DiDi Global",
+    "title": "Software Engineer Intern - Simulation",
+    "group": "supported",
+    "expected": "Expired",
+    "evidence": "Archived posting. 302 with error=true. Job API 404 and ID missing from 10 public openings.",
+    "reviewed": "2026-12-23T11:34:02.599598+00:00",
+    "archive": "old3"
+  },
+  {
+    "url": "https://jobs.lever.co/veeva/60dee690-248c-4635-8995-eb6061ff97b1",
+    "source": "Lever",
+    "company": "veeva",
+    "title": "Director - Medtech Strategy - China",
+    "group": "supported",
+    "expected": "Active",
+    "evidence": "Public posting with application path https://jobs.lever.co/veeva/60dee690-248c-4635-8995-eb6061ff97b1/apply",
+    "reviewed": "2026-12-23T11:34:11.315406+00:00",
+    "publisher": "https://api.lever.co/v0/postings/veeva?mode=json"
+  },
+  {
+    "url": "https://jobs.lever.co/klue/b88e45c3-c067-410b-a7d3-ca23142b9bef",
+    "source": "Lever",
+    "company": "Klue",
+    "title": "Data Analyst Intern",
+    "group": "supported",
+    "expected": "Expired",
+    "evidence": "Archived posting. HTTP 404 with explicit Lever posting removal notice.",
+    "reviewed": "2026-12-23T11:33:57.899420+00:00",
+    "archive": "old"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/ramp/a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+    "source": "Ashby",
+    "company": "ramp",
+    "title": "HRIS Analyst (Workday)",
+    "group": "supported",
+    "expected": "Active",
+    "evidence": "Public posting with application path https://jobs.ashbyhq.com/ramp/a11f7720-f3a8-4e86-9cc6-562bb11420b2/application",
+    "reviewed": "2026-12-23T11:34:05.738037+00:00",
+    "publisher": "https://api.ashbyhq.com/posting-api/job-board/ramp"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/Bizly/adcd027f-ead4-4f59-a73f-42af31cd592a",
+    "source": "Ashby",
+    "company": "Bizly",
+    "title": "Backend Developer Intern",
+    "group": "supported",
+    "expected": "Expired",
+    "evidence": "Archived posting. Direct and application routes both HTTP 404 on publisher site.",
+    "reviewed": "2026-12-23T11:33:57.829609+00:00",
+    "archive": "old"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8970856002",
+    "source": "Greenhouse",
+    "company": "discord",
+    "title": "Senior Litigation Counsel",
+    "group": "supported",
+    "expected": "Active",
+    "evidence": "Public board and individual job ID with 12 application questions.",
+    "reviewed": "2026-12-23T11:34:14.590518+00:00",
+    "publisher": "https://boards-api.greenhouse.io/v1/boards/discord/jobs"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/integra/jobs/5134592008",
+    "source": "Greenhouse",
+    "company": "Integra FEC",
+    "title": "Data Scientist Intern - PhD",
+    "group": "supported",
+    "expected": "Expired",
+    "evidence": "Archived posting. 302 with error=true. Job API 404 and ID missing from 12 public openings.",
+    "reviewed": "2026-12-23T11:34:10.832160+00:00",
+    "archive": "old3"
+  },
+  {
+    "url": "https://jobs.lever.co/veeva/bf0d1b6b-54cc-4144-9dbd-f6486c848109",
+    "source": "Lever",
+    "company": "veeva",
+    "title": "Master Class - Business Consultant - Life Sciences Consulting",
+    "group": "supported",
+    "expected": "Active",
+    "evidence": "Public posting with application path https://jobs.lever.co/veeva/bf0d1b6b-54cc-4144-9dbd-f6486c848109/apply",
+    "reviewed": "2026-12-23T11:34:11.315406+00:00",
+    "publisher": "https://api.lever.co/v0/postings/veeva?mode=json"
+  },
+  {
+    "url": "https://jobs.lever.co/lendbuzz/20680ca7-89fb-4fb4-9b5c-c0e3ab78deff",
+    "source": "Lever",
+    "company": "Lendbuzz",
+    "title": "Fullstack Engineering Coop",
+    "group": "supported",
+    "expected": "Expired",
+    "evidence": "Archived posting. HTTP 404 with explicit Lever posting removal notice.",
+    "reviewed": "2026-12-23T11:34:01.826707+00:00",
+    "archive": "old"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/ramp/f1ebd439-56ed-4d12-a8fd-979c74604eca",
+    "source": "Ashby",
+    "company": "ramp",
+    "title": "Manager, Sales Development | Commercial",
+    "group": "supported",
+    "expected": "Active",
+    "evidence": "Public posting with application path https://jobs.ashbyhq.com/ramp/f1ebd439-56ed-4d12-a8fd-979c74604eca/application",
+    "reviewed": "2026-12-23T11:34:05.738037+00:00",
+    "publisher": "https://api.ashbyhq.com/posting-api/job-board/ramp"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/patreon/2aff03b3-c9be-4590-968c-8439c090c2f2",
+    "source": "Ashby",
+    "company": "Patreon",
+    "title": "Software Engineering Intern",
+    "group": "supported",
+    "expected": "Expired",
+    "evidence": "Archived posting. Direct and application routes both HTTP 404 on publisher site.",
+    "reviewed": "2026-12-23T11:34:03.388452+00:00",
+    "archive": "old"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/discord/jobs/8907804002",
+    "source": "Greenhouse",
+    "company": "discord",
+    "title": "Senior Manager, Global Indirect Tax",
+    "group": "supported",
+    "expected": "Active",
+    "evidence": "Public board and individual job ID with 14 application questions.",
+    "reviewed": "2026-12-23T11:34:15.884151+00:00",
+    "publisher": "https://boards-api.greenhouse.io/v1/boards/discord/jobs"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/integrainterns/jobs/5134523008",
+    "source": "Greenhouse",
+    "company": "Integra FEC",
+    "title": "Data Analyst Intern",
+    "group": "supported",
+    "expected": "Expired",
+    "evidence": "Archived posting. 302 with error=true. Job API 404 and ID missing from 7 public openings.",
+    "reviewed": "2026-12-23T11:34:15.535557+00:00",
+    "archive": "old3"
+  },
+  {
+    "url": "https://jobs.lever.co/veeva/1d0dc58c-05db-43df-aac1-72d32f85d2fc",
+    "source": "Lever",
+    "company": "veeva",
+    "title": "QA Engineer for Mobile (Remote)",
+    "group": "supported",
+    "expected": "Active",
+    "evidence": "Public posting with application path https://jobs.lever.co/veeva/1d0dc58c-05db-43df-aac1-72d32f85d2fc/apply",
+    "reviewed": "2026-12-23T11:34:11.316394+00:00",
+    "publisher": "https://api.lever.co/v0/postings/veeva?mode=json"
+  },
+  {
+    "url": "https://jobs.lever.co/nimblerx/f1b1c7ab-60f4-4051-93ea-d2dbba1cee9c",
+    "source": "Lever",
+    "company": "NimbleRx",
+    "title": "Software Engineer Intern",
+    "group": "supported",
+    "expected": "Expired",
+    "evidence": "Archived posting. HTTP 404 with explicit Lever posting removal notice.",
+    "reviewed": "2026-12-23T11:34:06.764246+00:00",
+    "archive": "old"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/ramp/e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+    "source": "Ashby",
+    "company": "ramp",
+    "title": "Product Operations | General Builder (All Levels)",
+    "group": "supported",
+    "expected": "Active",
+    "evidence": "Public posting with application path https://jobs.ashbyhq.com/ramp/e0cca3aa-24f7-46ca-9493-9984a7ae2285/application",
+    "reviewed": "2026-12-23T11:34:05.738037+00:00",
+    "publisher": "https://api.ashbyhq.com/posting-api/job-board/ramp"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/GPTZero/e1f12af2-d017-4fca-a9af-99431d989d53",
+    "source": "Ashby",
+    "company": "GPTZero",
+    "title": "Software Engineering Intern",
+    "group": "supported",
+    "expected": "Expired",
+    "evidence": "Archived posting. Direct and application routes both HTTP 404 on publisher site.",
+    "reviewed": "2026-12-23T11:34:09.695243+00:00",
+    "archive": "old"
+  },
+  {
+    "url": "https://unstop.com/internships/software-engineer-internship-visa-inc-1819764",
+    "source": "Unstop",
+    "group": "restricted",
+    "expected": "Expired",
+    "evidence": "Public AMP page | Closed 3 Dec 2026",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "url": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=191026918087&logstr=srprestapi",
+    "source": "Naukri",
+    "group": "restricted",
+    "expected": "Unknown",
+    "evidence": "No independently verified status",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "url": "https://in.indeed.com/job/software-developer-d006501f7a9f15a7",
+    "source": "Indeed",
+    "group": "restricted",
+    "expected": "Unknown",
+    "evidence": "No independently verified status",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "url": "https://www.instahyre.com/job-507097-software-engineer-apprentice-at-bank-of-america-gurgaon-hyderabad-mumbai/",
+    "source": "Instahyre",
+    "group": "restricted",
+    "expected": "Unknown",
+    "evidence": "No independently verified status",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "url": "https://www.workatastartup.com/jobs/13302",
+    "source": "Work at a Startup",
+    "group": "restricted",
+    "expected": "Unknown",
+    "evidence": "Automation permission unavailable",
+    "reviewed": "2026-12-23"
+  }
+]

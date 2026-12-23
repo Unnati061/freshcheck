@@ -1,0 +1,1201 @@
+[
+  {
+    "title": "Administrative Business Partner",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd",
+    "source": "Lever",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:27:41.764Z",
+    "final_url": "https://api.lever.co/v0/postings/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd?mode=json",
+    "duration_ms": 2088,
+    "evidence": [
+      "robots.txt HTTP 200",
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 200",
+      "Posting ID 6ed76ce8-4156-4b60-b120-403538bd66cd",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:27:41.764Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "robots.txt HTTP 200",
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 200",
+          "Posting ID 6ed76ce8-4156-4b60-b120-403538bd66cd",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 2393,
+    "sent_at": "2026-12-23T11:27:39.642486+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Posting unavailable on both Lever and its public API.",
+    "method": "Public ATS + direct posting",
+    "final_url": "https://jobs.lever.co/webfx/cf2e63c1-94ba-4478-b1cd-acc54cadfc75",
+    "url": "https://jobs.lever.co/webfx/cf2e63c1-94ba-4478-b1cd-acc54cadfc75",
+    "source": "Lever",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:27:46.964Z",
+    "duration_ms": 4005,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 404",
+      "robots.txt HTTP 200",
+      "Crawl delay respected \u00b7 1s",
+      "Direct posting HTTP 404",
+      "Confirmed closed",
+      "Posting unavailable on both Lever and its public API."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:27:46.964Z",
+        "method": "Public ATS + direct posting",
+        "reason": "Posting unavailable on both Lever and its public API.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 404",
+          "robots.txt HTTP 200",
+          "Crawl delay respected \u00b7 1s",
+          "Direct posting HTTP 404",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 4100,
+    "sent_at": "2026-12-23T11:27:43.140566+00:00"
+  },
+  {
+    "title": "Head of Global Security Assurance",
+    "company": "Notion",
+    "status": "Active",
+    "reason": "Matching published posting on application route.",
+    "url": "https://jobs.ashbyhq.com/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+    "source": "Ashby",
+    "method": "Application destination",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:27:48.830Z",
+    "final_url": "https://jobs.ashbyhq.com/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0/application",
+    "duration_ms": 645,
+    "evidence": [
+      "robots.txt HTTP 200",
+      "HTTP 200",
+      "Posting ID 939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+      "Confirmed open",
+      "Matching published posting on application route."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:27:48.830Z",
+        "method": "Application destination",
+        "reason": "Matching published posting on application route.",
+        "evidence": [
+          "robots.txt HTTP 200",
+          "HTTP 200",
+          "Posting ID 939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 770,
+    "sent_at": "2026-12-23T11:27:48.343136+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "Alternate representation unavailable.",
+    "url": "https://jobs.ashbyhq.com/ramp/16ebfcfc-467b-40e5-b23e-a4d95db05539",
+    "source": "Ashby",
+    "method": "Application destination",
+    "category": "Insufficient or conflicting evidence",
+    "checked_at": "2026-12-23T11:27:49.684Z",
+    "final_url": "https://jobs.ashbyhq.com/ramp/16ebfcfc-467b-40e5-b23e-a4d95db05539/application",
+    "duration_ms": 365,
+    "evidence": [
+      "HTTP 404",
+      "Insufficient or conflicting evidence",
+      "Alternate representation unavailable."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:27:49.684Z",
+        "method": "Application destination",
+        "reason": "Alternate representation unavailable.",
+        "evidence": [
+          "HTTP 404",
+          "Insufficient or conflicting evidence"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": "2026-12-23T11:32:49.684Z",
+    "api_status": 200,
+    "client_ms": 483,
+    "sent_at": "2026-12-23T11:27:49.464252+00:00"
+  },
+  {
+    "title": "Account Executive, Commercial",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8420352?gh_jid=8420352",
+    "source": "Greenhouse",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:27:51.076Z",
+    "final_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs/8420352?questions=true",
+    "duration_ms": 969,
+    "evidence": [
+      "robots.txt HTTP 200",
+      "HTTP 200",
+      "Posting ID 8420352",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:27:51.076Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "robots.txt HTTP 200",
+          "HTTP 200",
+          "Posting ID 8420352",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1057,
+    "sent_at": "2026-12-23T11:27:50.299749+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "No confirmed public ATS record.",
+    "url": "https://job-boards.greenhouse.io/chicagotradingreferral/jobs/4392223005",
+    "source": "Greenhouse",
+    "method": "Public ATS",
+    "category": "Insufficient or conflicting evidence",
+    "checked_at": "2026-12-23T11:27:52.109Z",
+    "final_url": "https://boards-api.greenhouse.io/v1/boards/chicagotradingreferral/jobs/4392223005?questions=true",
+    "duration_ms": 577,
+    "evidence": [
+      "HTTP 404",
+      "Insufficient or conflicting evidence",
+      "No confirmed public ATS record."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:27:52.109Z",
+        "method": "Public ATS",
+        "reason": "No confirmed public ATS record.",
+        "evidence": [
+          "HTTP 404",
+          "Insufficient or conflicting evidence"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": "2026-12-23T11:32:52.109Z",
+    "api_status": 200,
+    "client_ms": 663,
+    "sent_at": "2026-12-23T11:27:51.709090+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "Source timed out.",
+    "url": "https://jobs.lever.co/palantir/e8576397-de3b-41dd-8c34-34cad0e2ad4f",
+    "source": "Lever",
+    "method": "Public ATS",
+    "category": "Inaccessible source",
+    "checked_at": "2026-12-23T11:28:03.571Z",
+    "final_url": "https://api.lever.co/v0/postings/palantir/e8576397-de3b-41dd-8c34-34cad0e2ad4f?mode=json",
+    "duration_ms": 11000,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "Inaccessible source",
+      "Source timed out."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:03.571Z",
+        "method": "Public ATS",
+        "reason": "Source timed out.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "Inaccessible source"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 11119,
+    "sent_at": "2026-12-23T11:27:52.723721+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "Source timed out.",
+    "url": "https://jobs.lever.co/ambirobotics/e533e041-2c8f-4fb9-863e-e595b6e106fe",
+    "source": "Lever",
+    "method": "Public ATS",
+    "category": "Inaccessible source",
+    "checked_at": "2026-12-23T11:28:15.754Z",
+    "final_url": "https://api.lever.co/v0/postings/ambirobotics/e533e041-2c8f-4fb9-863e-e595b6e106fe?mode=json",
+    "duration_ms": 11001,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "Inaccessible source",
+      "Source timed out."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:15.754Z",
+        "method": "Public ATS",
+        "reason": "Source timed out.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "Inaccessible source"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 11083,
+    "sent_at": "2026-12-23T11:28:04.943770+00:00"
+  },
+  {
+    "title": "Enterprise Business Development Representative",
+    "company": "Notion",
+    "status": "Active",
+    "reason": "Matching published posting on application route.",
+    "url": "https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb",
+    "source": "Ashby",
+    "method": "Application destination",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:28:17.395Z",
+    "final_url": "https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb/application",
+    "duration_ms": 411,
+    "evidence": [
+      "HTTP 200",
+      "Posting ID 9c657032-41df-4799-99e6-28c8da06d5cb",
+      "Confirmed open",
+      "Matching published posting on application route."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:17.395Z",
+        "method": "Application destination",
+        "reason": "Matching published posting on application route.",
+        "evidence": [
+          "HTTP 200",
+          "Posting ID 9c657032-41df-4799-99e6-28c8da06d5cb",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 611,
+    "sent_at": "2026-12-23T11:28:17.129980+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "Alternate representation unavailable.",
+    "url": "https://jobs.ashbyhq.com/Athelas/693acb64-2be9-4633-9c88-09285faa8dc9",
+    "source": "Ashby",
+    "method": "Application destination",
+    "category": "Insufficient or conflicting evidence",
+    "checked_at": "2026-12-23T11:28:18.276Z",
+    "final_url": "https://jobs.ashbyhq.com/Athelas/693acb64-2be9-4633-9c88-09285faa8dc9/application",
+    "duration_ms": 332,
+    "evidence": [
+      "HTTP 404",
+      "Insufficient or conflicting evidence",
+      "Alternate representation unavailable."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:18.276Z",
+        "method": "Application destination",
+        "reason": "Alternate representation unavailable.",
+        "evidence": [
+          "HTTP 404",
+          "Insufficient or conflicting evidence"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": "2026-12-23T11:33:18.276Z",
+    "api_status": 200,
+    "client_ms": 495,
+    "sent_at": "2026-12-23T11:28:18.092714+00:00"
+  },
+  {
+    "title": "Account Executive Public Sector UKI Central Government ",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623",
+    "source": "Greenhouse",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:28:19.182Z",
+    "final_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs/8398623?questions=true",
+    "duration_ms": 366,
+    "evidence": [
+      "HTTP 200",
+      "Posting ID 8398623",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:19.182Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "HTTP 200",
+          "Posting ID 8398623",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 512,
+    "sent_at": "2026-12-23T11:28:18.939857+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "No confirmed public ATS record.",
+    "url": "https://job-boards.greenhouse.io/onapsis/jobs/8490508002",
+    "source": "Greenhouse",
+    "method": "Public ATS",
+    "category": "Insufficient or conflicting evidence",
+    "checked_at": "2026-12-23T11:28:20.243Z",
+    "final_url": "https://boards-api.greenhouse.io/v1/boards/onapsis/jobs/8490508002?questions=true",
+    "duration_ms": 623,
+    "evidence": [
+      "HTTP 404",
+      "Insufficient or conflicting evidence",
+      "No confirmed public ATS record."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:20.243Z",
+        "method": "Public ATS",
+        "reason": "No confirmed public ATS record.",
+        "evidence": [
+          "HTTP 404",
+          "Insufficient or conflicting evidence"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": "2026-12-23T11:33:20.243Z",
+    "api_status": 200,
+    "client_ms": 733,
+    "sent_at": "2026-12-23T11:28:19.803470+00:00"
+  },
+  {
+    "title": "Backend Software Engineer - Application Development",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://jobs.lever.co/palantir/ab7e3425-81d5-4705-a7b5-cd60c8a45cdb",
+    "source": "Lever",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:28:22.781Z",
+    "final_url": "https://api.lever.co/v0/postings/palantir/ab7e3425-81d5-4705-a7b5-cd60c8a45cdb?mode=json",
+    "duration_ms": 2086,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 200",
+      "Posting ID ab7e3425-81d5-4705-a7b5-cd60c8a45cdb",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:22.781Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 200",
+          "Posting ID ab7e3425-81d5-4705-a7b5-cd60c8a45cdb",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 2149,
+    "sent_at": "2026-12-23T11:28:20.892657+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Posting unavailable on both Lever and its public API.",
+    "method": "Public ATS + direct posting",
+    "final_url": "https://jobs.lever.co/sanctuary/44a0385e-a11d-476c-85f3-ce317da06e15",
+    "url": "https://jobs.lever.co/sanctuary/44a0385e-a11d-476c-85f3-ce317da06e15",
+    "source": "Lever",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:28:26.493Z",
+    "duration_ms": 2555,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 404",
+      "Crawl delay respected \u00b7 1s",
+      "Direct posting HTTP 404",
+      "Confirmed closed",
+      "Posting unavailable on both Lever and its public API."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:26.493Z",
+        "method": "Public ATS + direct posting",
+        "reason": "Posting unavailable on both Lever and its public API.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 404",
+          "Crawl delay respected \u00b7 1s",
+          "Direct posting HTTP 404",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 2668,
+    "sent_at": "2026-12-23T11:28:24.144852+00:00"
+  },
+  {
+    "title": "Enterprise Business Development Representative",
+    "company": "Notion",
+    "status": "Active",
+    "reason": "Matching published posting on application route.",
+    "url": "https://jobs.ashbyhq.com/notion/9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+    "source": "Ashby",
+    "method": "Application destination",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:28:28.168Z",
+    "final_url": "https://jobs.ashbyhq.com/notion/9a406802-a19e-4b0f-b1e5-340b3a7af6fd/application",
+    "duration_ms": 345,
+    "evidence": [
+      "HTTP 200",
+      "Posting ID 9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+      "Confirmed open",
+      "Matching published posting on application route."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:28.168Z",
+        "method": "Application destination",
+        "reason": "Matching published posting on application route.",
+        "evidence": [
+          "HTTP 200",
+          "Posting ID 9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 538,
+    "sent_at": "2026-12-23T11:28:27.922334+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "Alternate representation unavailable.",
+    "url": "https://jobs.ashbyhq.com/Cambly/49491a8e-b548-4afb-8309-dc21b58850ac",
+    "source": "Ashby",
+    "method": "Application destination",
+    "category": "Insufficient or conflicting evidence",
+    "checked_at": "2026-12-23T11:28:29.124Z",
+    "final_url": "https://jobs.ashbyhq.com/Cambly/49491a8e-b548-4afb-8309-dc21b58850ac/application",
+    "duration_ms": 474,
+    "evidence": [
+      "HTTP 404",
+      "Insufficient or conflicting evidence",
+      "Alternate representation unavailable."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:29.124Z",
+        "method": "Application destination",
+        "reason": "Alternate representation unavailable.",
+        "evidence": [
+          "HTTP 404",
+          "Insufficient or conflicting evidence"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": "2026-12-23T11:33:29.124Z",
+    "api_status": 200,
+    "client_ms": 1666,
+    "sent_at": "2026-12-23T11:28:28.812537+00:00"
+  },
+  {
+    "title": "Account Executive - Startups, Nordics",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8370889?gh_jid=8370889",
+    "source": "Greenhouse",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:28:31.262Z",
+    "final_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs/8370889?questions=true",
+    "duration_ms": 588,
+    "evidence": [
+      "HTTP 200",
+      "Posting ID 8370889",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:31.262Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "HTTP 200",
+          "Posting ID 8370889",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 712,
+    "sent_at": "2026-12-23T11:28:30.832447+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "No confirmed public ATS record.",
+    "url": "https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/5982339004",
+    "source": "Greenhouse",
+    "method": "Public ATS",
+    "category": "Insufficient or conflicting evidence",
+    "checked_at": "2026-12-23T11:28:32.066Z",
+    "final_url": "https://boards-api.greenhouse.io/v1/boards/horacemannservicecorporation/jobs/5982339004?questions=true",
+    "duration_ms": 355,
+    "evidence": [
+      "HTTP 404",
+      "Insufficient or conflicting evidence",
+      "No confirmed public ATS record."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:32.066Z",
+        "method": "Public ATS",
+        "reason": "No confirmed public ATS record.",
+        "evidence": [
+          "HTTP 404",
+          "Insufficient or conflicting evidence"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": "2026-12-23T11:33:32.066Z",
+    "api_status": 200,
+    "client_ms": 438,
+    "sent_at": "2026-12-23T11:28:31.897470+00:00"
+  },
+  {
+    "title": "Backend Software Engineer - Defense",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://jobs.lever.co/palantir/1345438c-ebfc-4fa5-b545-30c1414f317c",
+    "source": "Lever",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:28:34.969Z",
+    "final_url": "https://api.lever.co/v0/postings/palantir/1345438c-ebfc-4fa5-b545-30c1414f317c?mode=json",
+    "duration_ms": 2453,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 200",
+      "Posting ID 1345438c-ebfc-4fa5-b545-30c1414f317c",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:34.969Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 200",
+          "Posting ID 1345438c-ebfc-4fa5-b545-30c1414f317c",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 2548,
+    "sent_at": "2026-12-23T11:28:32.696842+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Posting unavailable on both Lever and its public API.",
+    "method": "Public ATS + direct posting",
+    "final_url": "https://jobs.lever.co/theblockcrypto/00ecc02c-b30e-4d1b-a02b-2f400e53e66a",
+    "url": "https://jobs.lever.co/theblockcrypto/00ecc02c-b30e-4d1b-a02b-2f400e53e66a",
+    "source": "Lever",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:28:38.801Z",
+    "duration_ms": 2617,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 404",
+      "Crawl delay respected \u00b7 1s",
+      "Direct posting HTTP 404",
+      "Confirmed closed",
+      "Posting unavailable on both Lever and its public API."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:38.801Z",
+        "method": "Public ATS + direct posting",
+        "reason": "Posting unavailable on both Lever and its public API.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 404",
+          "Crawl delay respected \u00b7 1s",
+          "Direct posting HTTP 404",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 2739,
+    "sent_at": "2026-12-23T11:28:36.346880+00:00"
+  },
+  {
+    "title": "Business Development Representative",
+    "company": "Notion",
+    "status": "Active",
+    "reason": "Matching published posting on application route.",
+    "url": "https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733",
+    "source": "Ashby",
+    "method": "Application destination",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:28:40.344Z",
+    "final_url": "https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733/application",
+    "duration_ms": 312,
+    "evidence": [
+      "HTTP 200",
+      "Posting ID c64a2cda-4c84-45bd-823d-f9141c316733",
+      "Confirmed open",
+      "Matching published posting on application route."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:40.344Z",
+        "method": "Application destination",
+        "reason": "Matching published posting on application route.",
+        "evidence": [
+          "HTTP 200",
+          "Posting ID c64a2cda-4c84-45bd-823d-f9141c316733",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 455,
+    "sent_at": "2026-12-23T11:28:40.193252+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "Alternate representation unavailable.",
+    "url": "https://jobs.ashbyhq.com/Jerry/935c8e16-9191-4965-9273-14e0e1942ff2",
+    "source": "Ashby",
+    "method": "Application destination",
+    "category": "Insufficient or conflicting evidence",
+    "checked_at": "2026-12-23T11:28:41.159Z",
+    "final_url": "https://jobs.ashbyhq.com/Jerry/935c8e16-9191-4965-9273-14e0e1942ff2/application",
+    "duration_ms": 344,
+    "evidence": [
+      "HTTP 404",
+      "Insufficient or conflicting evidence",
+      "Alternate representation unavailable."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:41.159Z",
+        "method": "Application destination",
+        "reason": "Alternate representation unavailable.",
+        "evidence": [
+          "HTTP 404",
+          "Insufficient or conflicting evidence"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": "2026-12-23T11:33:41.159Z",
+    "api_status": 200,
+    "client_ms": 429,
+    "sent_at": "2026-12-23T11:28:41.001981+00:00"
+  },
+  {
+    "title": "AI Security Research & Red Team Engineer",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8097321?gh_jid=8097321",
+    "source": "Greenhouse",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:28:41.953Z",
+    "final_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs/8097321?questions=true",
+    "duration_ms": 365,
+    "evidence": [
+      "HTTP 200",
+      "Posting ID 8097321",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:41.953Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "HTTP 200",
+          "Posting ID 8097321",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 461,
+    "sent_at": "2026-12-23T11:28:41.788909+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "No confirmed public ATS record.",
+    "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/7714834003",
+    "source": "Greenhouse",
+    "method": "Public ATS",
+    "category": "Insufficient or conflicting evidence",
+    "checked_at": "2026-12-23T11:28:42.774Z",
+    "final_url": "https://boards-api.greenhouse.io/v1/boards/globalizationpartners/jobs/7714834003?questions=true",
+    "duration_ms": 356,
+    "evidence": [
+      "HTTP 404",
+      "Insufficient or conflicting evidence",
+      "No confirmed public ATS record."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:42.774Z",
+        "method": "Public ATS",
+        "reason": "No confirmed public ATS record.",
+        "evidence": [
+          "HTTP 404",
+          "Insufficient or conflicting evidence"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": "2026-12-23T11:33:42.774Z",
+    "api_status": 200,
+    "client_ms": 444,
+    "sent_at": "2026-12-23T11:28:42.602116+00:00"
+  },
+  {
+    "title": "Backend Software Engineer - Defense",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://jobs.lever.co/palantir/d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5",
+    "source": "Lever",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:28:44.912Z",
+    "final_url": "https://api.lever.co/v0/postings/palantir/d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5?mode=json",
+    "duration_ms": 1684,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 200",
+      "Posting ID d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:44.912Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 200",
+          "Posting ID d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 1818,
+    "sent_at": "2026-12-23T11:28:43.402363+00:00"
+  },
+  {
+    "status": "Expired",
+    "reason": "Posting unavailable on both Lever and its public API.",
+    "method": "Public ATS + direct posting",
+    "final_url": "https://jobs.lever.co/pointclickcare/c9fecaa4-6c6f-477b-8b91-abb745aeb455",
+    "url": "https://jobs.lever.co/pointclickcare/c9fecaa4-6c6f-477b-8b91-abb745aeb455",
+    "source": "Lever",
+    "category": "Confirmed closed",
+    "checked_at": "2026-12-23T11:28:48.743Z",
+    "duration_ms": 2576,
+    "evidence": [
+      "Crawl delay respected \u00b7 1s",
+      "HTTP 404",
+      "Crawl delay respected \u00b7 1s",
+      "Direct posting HTTP 404",
+      "Confirmed closed",
+      "Posting unavailable on both Lever and its public API."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:48.743Z",
+        "method": "Public ATS + direct posting",
+        "reason": "Posting unavailable on both Lever and its public API.",
+        "evidence": [
+          "Crawl delay respected \u00b7 1s",
+          "HTTP 404",
+          "Crawl delay respected \u00b7 1s",
+          "Direct posting HTTP 404",
+          "Confirmed closed"
+        ]
+      }
+    ],
+    "decision": "Remove",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 2784,
+    "sent_at": "2026-12-23T11:28:46.324470+00:00"
+  },
+  {
+    "title": "Manager, Sales Development",
+    "company": "Notion",
+    "status": "Active",
+    "reason": "Matching published posting on application route.",
+    "url": "https://jobs.ashbyhq.com/notion/d02d5ff4-fea3-4be8-b142-cb120e966399",
+    "source": "Ashby",
+    "method": "Application destination",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:28:50.337Z",
+    "final_url": "https://jobs.ashbyhq.com/notion/d02d5ff4-fea3-4be8-b142-cb120e966399/application",
+    "duration_ms": 318,
+    "evidence": [
+      "HTTP 200",
+      "Posting ID d02d5ff4-fea3-4be8-b142-cb120e966399",
+      "Confirmed open",
+      "Matching published posting on application route."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:50.337Z",
+        "method": "Application destination",
+        "reason": "Matching published posting on application route.",
+        "evidence": [
+          "HTTP 200",
+          "Posting ID d02d5ff4-fea3-4be8-b142-cb120e966399",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 435,
+    "sent_at": "2026-12-23T11:28:50.214984+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "Alternate representation unavailable.",
+    "url": "https://jobs.ashbyhq.com/Zello/84006244-1cdd-4626-92ef-6abf7ac3d807",
+    "source": "Ashby",
+    "method": "Application destination",
+    "category": "Insufficient or conflicting evidence",
+    "checked_at": "2026-12-23T11:28:51.220Z",
+    "final_url": "https://jobs.ashbyhq.com/Zello/84006244-1cdd-4626-92ef-6abf7ac3d807/application",
+    "duration_ms": 406,
+    "evidence": [
+      "HTTP 404",
+      "Insufficient or conflicting evidence",
+      "Alternate representation unavailable."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:51.220Z",
+        "method": "Application destination",
+        "reason": "Alternate representation unavailable.",
+        "evidence": [
+          "HTTP 404",
+          "Insufficient or conflicting evidence"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": "2026-12-23T11:33:51.220Z",
+    "api_status": 200,
+    "client_ms": 482,
+    "sent_at": "2026-12-23T11:28:51.006305+00:00"
+  },
+  {
+    "title": "Associate Account Executive \u2013 New Business, Benelux Territory",
+    "status": "Active",
+    "reason": "Matching ATS posting and application path.",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8497756?gh_jid=8497756",
+    "source": "Greenhouse",
+    "method": "Public ATS",
+    "category": "Confirmed open",
+    "checked_at": "2026-12-23T11:28:52.014Z",
+    "final_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs/8497756?questions=true",
+    "duration_ms": 363,
+    "evidence": [
+      "HTTP 200",
+      "Posting ID 8497756",
+      "Confirmed open",
+      "Matching ATS posting and application path."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:52.014Z",
+        "method": "Public ATS",
+        "reason": "Matching ATS posting and application path.",
+        "evidence": [
+          "HTTP 200",
+          "Posting ID 8497756",
+          "Confirmed open"
+        ]
+      }
+    ],
+    "decision": "Keep",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 447,
+    "sent_at": "2026-12-23T11:28:51.842193+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "No confirmed public ATS record.",
+    "url": "https://job-boards.greenhouse.io/boxinc/jobs/7851783",
+    "source": "Greenhouse",
+    "method": "Public ATS",
+    "category": "Insufficient or conflicting evidence",
+    "checked_at": "2026-12-23T11:28:52.852Z",
+    "final_url": "https://boards-api.greenhouse.io/v1/boards/boxinc/jobs/7851783?questions=true",
+    "duration_ms": 349,
+    "evidence": [
+      "HTTP 404",
+      "Insufficient or conflicting evidence",
+      "No confirmed public ATS record."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:52.852Z",
+        "method": "Public ATS",
+        "reason": "No confirmed public ATS record.",
+        "evidence": [
+          "HTTP 404",
+          "Insufficient or conflicting evidence"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": "2026-12-23T11:33:52.852Z",
+    "api_status": 200,
+    "client_ms": 552,
+    "sent_at": "2026-12-23T11:28:52.642956+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "Source policy could not be confirmed.",
+    "url": "https://unstop.com/internships/software-engineer-internship-visa-inc-1819764",
+    "source": "Unstop",
+    "method": "HTTP",
+    "category": "Inaccessible source",
+    "checked_at": "2026-12-23T11:28:53.895Z",
+    "final_url": "https://unstop.com/internships/software-engineer-internship-visa-inc-1819764/amp",
+    "duration_ms": 508,
+    "evidence": [
+      "robots.txt HTTP 403",
+      "Inaccessible source",
+      "Source policy could not be confirmed."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:53.895Z",
+        "method": "HTTP",
+        "reason": "Source policy could not be confirmed.",
+        "evidence": [
+          "robots.txt HTTP 403",
+          "Inaccessible source"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 629,
+    "sent_at": "2026-12-23T11:28:53.547033+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "No authorized hosted adapter for this URL.",
+    "url": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=191026918087&logstr=srprestapi",
+    "source": "Unsupported",
+    "method": "Source policy",
+    "category": "Inaccessible source",
+    "checked_at": "2026-12-23T11:28:54.416Z",
+    "final_url": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=191026918087&logstr=srprestapi",
+    "duration_ms": 0,
+    "evidence": [
+      "Inaccessible source",
+      "No authorized hosted adapter for this URL."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:54.416Z",
+        "method": "Source policy",
+        "reason": "No authorized hosted adapter for this URL.",
+        "evidence": [
+          "Inaccessible source"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 144,
+    "sent_at": "2026-12-23T11:28:54.537003+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "No authorized hosted adapter for this URL.",
+    "url": "https://in.indeed.com/job/software-developer-d006501f7a9f15a7",
+    "source": "Unsupported",
+    "method": "Source policy",
+    "category": "Inaccessible source",
+    "checked_at": "2026-12-23T11:28:54.891Z",
+    "final_url": "https://in.indeed.com/job/software-developer-d006501f7a9f15a7",
+    "duration_ms": 0,
+    "evidence": [
+      "Inaccessible source",
+      "No authorized hosted adapter for this URL."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:54.891Z",
+        "method": "Source policy",
+        "reason": "No authorized hosted adapter for this URL.",
+        "evidence": [
+          "Inaccessible source"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 124,
+    "sent_at": "2026-12-23T11:28:55.034864+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "No authorized hosted adapter for this URL.",
+    "url": "https://www.instahyre.com/job-507097-software-engineer-apprentice-at-bank-of-america-gurgaon-hyderabad-mumbai/",
+    "source": "Unsupported",
+    "method": "Source policy",
+    "category": "Inaccessible source",
+    "checked_at": "2026-12-23T11:28:55.366Z",
+    "final_url": "https://www.instahyre.com/job-507097-software-engineer-apprentice-at-bank-of-america-gurgaon-hyderabad-mumbai/",
+    "duration_ms": 0,
+    "evidence": [
+      "Inaccessible source",
+      "No authorized hosted adapter for this URL."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:55.366Z",
+        "method": "Source policy",
+        "reason": "No authorized hosted adapter for this URL.",
+        "evidence": [
+          "Inaccessible source"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 139,
+    "sent_at": "2026-12-23T11:28:55.514762+00:00"
+  },
+  {
+    "status": "Unverified",
+    "reason": "No authorized hosted adapter for this URL.",
+    "url": "https://www.workatastartup.com/jobs/13302",
+    "source": "Unsupported",
+    "method": "Source policy",
+    "category": "Inaccessible source",
+    "checked_at": "2026-12-23T11:28:55.848Z",
+    "final_url": "https://www.workatastartup.com/jobs/13302",
+    "duration_ms": 0,
+    "evidence": [
+      "Inaccessible source",
+      "No authorized hosted adapter for this URL."
+    ],
+    "attempts": [
+      {
+        "checked_at": "2026-12-23T11:28:55.848Z",
+        "method": "Source policy",
+        "reason": "No authorized hosted adapter for this URL.",
+        "evidence": [
+          "Inaccessible source"
+        ]
+      }
+    ],
+    "decision": "Deprioritize",
+    "next_check": null,
+    "api_status": 200,
+    "client_ms": 114,
+    "sent_at": "2026-12-23T11:28:56.009494+00:00"
+  }
+]

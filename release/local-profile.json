@@ -1,0 +1,135 @@
+[
+  {
+    "url": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd",
+    "status": "Active",
+    "duration_ms": 3015,
+    "requests": [
+      {
+        "host": "jobs.lever.co",
+        "path": "/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd",
+        "http": 200,
+        "characters": 727341,
+        "ms": 1337
+      }
+    ]
+  },
+  {
+    "url": "https://jobs.lever.co/webfx/cf2e63c1-94ba-4478-b1cd-acc54cadfc75",
+    "status": "Expired",
+    "duration_ms": 4141,
+    "requests": [
+      {
+        "host": "jobs.lever.co",
+        "path": "/webfx/cf2e63c1-94ba-4478-b1cd-acc54cadfc75",
+        "http": 404,
+        "characters": 297429,
+        "ms": 3244
+      }
+    ]
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+    "status": "Active",
+    "duration_ms": 3547,
+    "requests": [
+      {
+        "host": "jobs.ashbyhq.com",
+        "path": "/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+        "http": 200,
+        "characters": 78810,
+        "ms": 989
+      },
+      {
+        "host": "jobs.ashbyhq.com",
+        "path": "/robots.txt",
+        "http": 200,
+        "characters": 63,
+        "ms": 566
+      },
+      {
+        "host": "jobs.ashbyhq.com",
+        "path": "/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0/application",
+        "http": 200,
+        "characters": 78810,
+        "ms": 618
+      }
+    ]
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/ramp/16ebfcfc-467b-40e5-b23e-a4d95db05539",
+    "status": "Expired",
+    "duration_ms": 1313,
+    "requests": [
+      {
+        "host": "jobs.ashbyhq.com",
+        "path": "/ramp/16ebfcfc-467b-40e5-b23e-a4d95db05539",
+        "http": 404,
+        "characters": 9076,
+        "ms": 498
+      }
+    ]
+  },
+  {
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8420352?gh_jid=8420352",
+    "status": "Active",
+    "duration_ms": 2172,
+    "requests": [
+      {
+        "host": "boards.greenhouse.io",
+        "path": "/cloudflare/jobs/8420352",
+        "http": 301,
+        "characters": 0,
+        "ms": 585
+      },
+      {
+        "host": "job-boards.greenhouse.io",
+        "path": "/cloudflare/jobs/8420352",
+        "http": 200,
+        "characters": 69065,
+        "ms": 650
+      }
+    ]
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/chicagotradingreferral/jobs/4392223005",
+    "status": "Expired",
+    "duration_ms": 5015,
+    "requests": [
+      {
+        "host": "job-boards.greenhouse.io",
+        "path": "/chicagotradingreferral/jobs/4392223005",
+        "http": 302,
+        "characters": 0,
+        "ms": 698
+      },
+      {
+        "host": "job-boards.greenhouse.io",
+        "path": "/chicagotradingreferral",
+        "http": 200,
+        "characters": 27436,
+        "ms": 507
+      },
+      {
+        "host": "boards-api.greenhouse.io",
+        "path": "/robots.txt",
+        "http": 200,
+        "characters": 131,
+        "ms": 455
+      },
+      {
+        "host": "boards-api.greenhouse.io",
+        "path": "/v1/boards/chicagotradingreferral/jobs/4392223005",
+        "http": 404,
+        "characters": 38,
+        "ms": 340
+      },
+      {
+        "host": "boards-api.greenhouse.io",
+        "path": "/v1/boards/chicagotradingreferral/jobs",
+        "http": 200,
+        "characters": 865,
+        "ms": 432
+      }
+    ]
+  }
+]

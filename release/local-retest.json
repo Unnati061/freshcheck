@@ -1,0 +1,1658 @@
+[
+  {
+    "url": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd",
+    "final_url": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Palantir Technologies",
+      "Location \u00b7 Singapore, Singapore",
+      "Apply control available",
+      "Listing has an application path."
+    ],
+    "title": "Administrative Business Partner",
+    "listing_id": "6ed76ce8-4156-4b60-b120-403538bd66cd",
+    "company": "Palantir Technologies",
+    "location": "Singapore, Singapore",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Palantir Technologies",
+          "Location \u00b7 Singapore, Singapore",
+          "Apply control available"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd",
+        "checked_at": "2026-12-23T11:30:50.984410+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:30:50.984410+00:00",
+    "duration_ms": 2968,
+    "api_status": 200,
+    "client_ms": 2975,
+    "sent_at": "2026-12-23T11:30:48.012901+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/webfx/cf2e63c1-94ba-4478-b1cd-acc54cadfc75",
+    "final_url": "https://jobs.lever.co/webfx/cf2e63c1-94ba-4478-b1cd-acc54cadfc75",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "listing_id": "cf2e63c1-94ba-4478-b1cd-acc54cadfc75",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.lever.co/webfx/cf2e63c1-94ba-4478-b1cd-acc54cadfc75",
+        "checked_at": "2026-12-23T11:30:53.455355+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:30:53.455355+00:00",
+    "duration_ms": 1359,
+    "api_status": 200,
+    "client_ms": 1367,
+    "sent_at": "2026-12-23T11:30:52.090764+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+    "final_url": "https://jobs.ashbyhq.com/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Notion",
+      "Location \u00b7 San Francisco",
+      "Requisition \u00b7 939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+      "Listing Id \u00b7 939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+      "Company \u00b7 Notion",
+      "Location \u00b7 San Francisco, California",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Notion",
+      "Location \u00b7 San Francisco",
+      "Requisition \u00b7 939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+      "Listing Id \u00b7 939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+      "Company \u00b7 Notion",
+      "Location \u00b7 San Francisco, California",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "Published job and application route match."
+    ],
+    "title": "Head of Global Security Assurance",
+    "company": "Notion",
+    "location": "San Francisco, California",
+    "requisition": "939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+    "listing_id": "939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Published job and application route match.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "Application destination",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Notion",
+          "Location \u00b7 San Francisco",
+          "Requisition \u00b7 939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+          "Listing Id \u00b7 939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+          "Company \u00b7 Notion",
+          "Location \u00b7 San Francisco, California",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "reason": "Publisher lists this exact opening.",
+        "final_url": "https://jobs.ashbyhq.com/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+        "checked_at": "2026-12-23T11:30:57.784549+00:00"
+      },
+      {
+        "method": "Application destination",
+        "url": "https://jobs.ashbyhq.com/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0/application",
+        "title": "Head of Global Security Assurance",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Notion",
+          "Location \u00b7 San Francisco",
+          "Requisition \u00b7 939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+          "Listing Id \u00b7 939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+          "Company \u00b7 Notion",
+          "Location \u00b7 San Francisco, California",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "final_url": "https://jobs.ashbyhq.com/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0/application",
+        "mime": "text/html",
+        "fallback": false,
+        "company": "Notion",
+        "location": "San Francisco, California",
+        "requisition": "939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+        "listing_id": "939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+        "reason": "Published job and application route match.",
+        "checked_at": "2026-12-23T11:30:57.784549+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:30:57.784549+00:00",
+    "duration_ms": 3234,
+    "api_status": 200,
+    "client_ms": 3229,
+    "sent_at": "2026-12-23T11:30:54.559330+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/ramp/16ebfcfc-467b-40e5-b23e-a4d95db05539",
+    "final_url": "https://jobs.ashbyhq.com/ramp/16ebfcfc-467b-40e5-b23e-a4d95db05539",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.ashbyhq.com/ramp/16ebfcfc-467b-40e5-b23e-a4d95db05539",
+        "checked_at": "2026-12-23T11:30:59.676597+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:30:59.676597+00:00",
+    "duration_ms": 1531,
+    "api_status": 200,
+    "client_ms": 1539,
+    "sent_at": "2026-12-23T11:30:58.139812+00:00"
+  },
+  {
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8420352?gh_jid=8420352",
+    "final_url": "https://job-boards.greenhouse.io/cloudflare/jobs/8420352?gh_jid=8420352",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 301",
+      "HTTP 200",
+      "Apply control available",
+      "Application form present",
+      "Listing has an application path."
+    ],
+    "title": "Account Executive, Commercial",
+    "listing_id": "8420352",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 301",
+          "HTTP 200",
+          "Apply control available",
+          "Application form present"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://job-boards.greenhouse.io/cloudflare/jobs/8420352?gh_jid=8420352",
+        "checked_at": "2026-12-23T11:31:01.875682+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:31:01.875682+00:00",
+    "duration_ms": 1844,
+    "api_status": 200,
+    "client_ms": 1847,
+    "sent_at": "2026-12-23T11:31:00.030014+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/chicagotradingreferral/jobs/4392223005",
+    "final_url": "https://job-boards.greenhouse.io/chicagotradingreferral?error=true",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 302",
+      "HTTP 200",
+      "Employer board redirected job with error=true",
+      "HTTP 404",
+      "HTTP 200",
+      "ID 4392223005 absent from all 1 published jobs",
+      "Job unavailable on its board and individual API."
+    ],
+    "title": null,
+    "listing_id": "4392223005",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Job unavailable on its board and individual API.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "Board redirect + public ATS",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 302",
+          "HTTP 200"
+        ],
+        "reason": "Redirected to a general careers page.",
+        "final_url": "https://job-boards.greenhouse.io/chicagotradingreferral?error=true",
+        "checked_at": "2026-12-23T11:31:06.766842+00:00"
+      },
+      {
+        "method": "Board redirect + public ATS",
+        "evidence": [
+          "Employer board redirected job with error=true",
+          "HTTP 404",
+          "HTTP 200",
+          "ID 4392223005 absent from all 1 published jobs"
+        ],
+        "reason": "Job unavailable on its board and individual API.",
+        "final_url": "https://boards-api.greenhouse.io/v1/boards/chicagotradingreferral/jobs",
+        "mime": "application/json",
+        "checked_at": "2026-12-23T11:31:06.766842+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:31:06.766842+00:00",
+    "duration_ms": 4547,
+    "api_status": 200,
+    "client_ms": 4540,
+    "sent_at": "2026-12-23T11:31:02.230355+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/palantir/e8576397-de3b-41dd-8c34-34cad0e2ad4f",
+    "final_url": "https://jobs.lever.co/palantir/e8576397-de3b-41dd-8c34-34cad0e2ad4f",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Palantir Technologies",
+      "Location \u00b7 London, United Kingdom",
+      "Apply control available",
+      "Listing has an application path."
+    ],
+    "title": "Administrative Business Partner - UK Government",
+    "listing_id": "e8576397-de3b-41dd-8c34-34cad0e2ad4f",
+    "company": "Palantir Technologies",
+    "location": "London, United Kingdom",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Palantir Technologies",
+          "Location \u00b7 London, United Kingdom",
+          "Apply control available"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://jobs.lever.co/palantir/e8576397-de3b-41dd-8c34-34cad0e2ad4f",
+        "checked_at": "2026-12-23T11:31:09.169172+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:31:09.169172+00:00",
+    "duration_ms": 2031,
+    "api_status": 200,
+    "client_ms": 2050,
+    "sent_at": "2026-12-23T11:31:07.122348+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/ambirobotics/e533e041-2c8f-4fb9-863e-e595b6e106fe",
+    "final_url": "https://jobs.lever.co/ambirobotics/e533e041-2c8f-4fb9-863e-e595b6e106fe",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "listing_id": "e533e041-2c8f-4fb9-863e-e595b6e106fe",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.lever.co/ambirobotics/e533e041-2c8f-4fb9-863e-e595b6e106fe",
+        "checked_at": "2026-12-23T11:31:11.910521+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:31:11.910521+00:00",
+    "duration_ms": 1640,
+    "api_status": 200,
+    "client_ms": 1639,
+    "sent_at": "2026-12-23T11:31:10.275153+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb",
+    "final_url": "https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Notion",
+      "Location \u00b7 New York",
+      "Requisition \u00b7 9c657032-41df-4799-99e6-28c8da06d5cb",
+      "Listing Id \u00b7 9c657032-41df-4799-99e6-28c8da06d5cb",
+      "Company \u00b7 Notion",
+      "Location \u00b7 New York, New York",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Notion",
+      "Location \u00b7 New York",
+      "Requisition \u00b7 9c657032-41df-4799-99e6-28c8da06d5cb",
+      "Listing Id \u00b7 9c657032-41df-4799-99e6-28c8da06d5cb",
+      "Company \u00b7 Notion",
+      "Location \u00b7 New York, New York",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "Published job and application route match."
+    ],
+    "title": "Enterprise Business Development Representative",
+    "company": "Notion",
+    "location": "New York, New York",
+    "requisition": "9c657032-41df-4799-99e6-28c8da06d5cb",
+    "listing_id": "9c657032-41df-4799-99e6-28c8da06d5cb",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Published job and application route match.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "Application destination",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Notion",
+          "Location \u00b7 New York",
+          "Requisition \u00b7 9c657032-41df-4799-99e6-28c8da06d5cb",
+          "Listing Id \u00b7 9c657032-41df-4799-99e6-28c8da06d5cb",
+          "Company \u00b7 Notion",
+          "Location \u00b7 New York, New York",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "reason": "Publisher lists this exact opening.",
+        "final_url": "https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb",
+        "checked_at": "2026-12-23T11:31:16.314932+00:00"
+      },
+      {
+        "method": "Application destination",
+        "url": "https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb/application",
+        "title": "Enterprise Business Development Representative",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Notion",
+          "Location \u00b7 New York",
+          "Requisition \u00b7 9c657032-41df-4799-99e6-28c8da06d5cb",
+          "Listing Id \u00b7 9c657032-41df-4799-99e6-28c8da06d5cb",
+          "Company \u00b7 Notion",
+          "Location \u00b7 New York, New York",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "final_url": "https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb/application",
+        "mime": "text/html",
+        "fallback": false,
+        "company": "Notion",
+        "location": "New York, New York",
+        "requisition": "9c657032-41df-4799-99e6-28c8da06d5cb",
+        "listing_id": "9c657032-41df-4799-99e6-28c8da06d5cb",
+        "reason": "Published job and application route match.",
+        "checked_at": "2026-12-23T11:31:16.314932+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:31:16.314932+00:00",
+    "duration_ms": 3297,
+    "api_status": 200,
+    "client_ms": 3301,
+    "sent_at": "2026-12-23T11:31:13.015892+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/Athelas/693acb64-2be9-4633-9c88-09285faa8dc9",
+    "final_url": "https://jobs.ashbyhq.com/Athelas/693acb64-2be9-4633-9c88-09285faa8dc9",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.ashbyhq.com/Athelas/693acb64-2be9-4633-9c88-09285faa8dc9",
+        "checked_at": "2026-12-23T11:31:18.202121+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:31:18.202121+00:00",
+    "duration_ms": 1531,
+    "api_status": 200,
+    "client_ms": 1535,
+    "sent_at": "2026-12-23T11:31:16.669610+00:00"
+  },
+  {
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623",
+    "final_url": "https://job-boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 301",
+      "HTTP 200",
+      "Apply control available",
+      "Application form present",
+      "Listing has an application path."
+    ],
+    "title": "Account Executive Public Sector UKI Central Government",
+    "listing_id": "8398623",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 301",
+          "HTTP 200",
+          "Apply control available",
+          "Application form present"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://job-boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623",
+        "checked_at": "2026-12-23T11:31:21.270717+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:31:21.270717+00:00",
+    "duration_ms": 2719,
+    "api_status": 200,
+    "client_ms": 2715,
+    "sent_at": "2026-12-23T11:31:18.558815+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/onapsis/jobs/8490508002",
+    "final_url": "https://job-boards.greenhouse.io/onapsis?error=true",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 302",
+      "HTTP 200",
+      "Employer board redirected job with error=true",
+      "HTTP 404",
+      "HTTP 200",
+      "ID 8490508002 absent from all 20 published jobs",
+      "Job unavailable on its board and individual API."
+    ],
+    "title": null,
+    "listing_id": "8490508002",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Job unavailable on its board and individual API.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "Board redirect + public ATS",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 302",
+          "HTTP 200"
+        ],
+        "reason": "Redirected to a general careers page.",
+        "final_url": "https://job-boards.greenhouse.io/onapsis?error=true",
+        "checked_at": "2026-12-23T11:31:26.852793+00:00"
+      },
+      {
+        "method": "Board redirect + public ATS",
+        "evidence": [
+          "Employer board redirected job with error=true",
+          "HTTP 404",
+          "HTTP 200",
+          "ID 8490508002 absent from all 20 published jobs"
+        ],
+        "reason": "Job unavailable on its board and individual API.",
+        "final_url": "https://boards-api.greenhouse.io/v1/boards/onapsis/jobs",
+        "mime": "application/json",
+        "checked_at": "2026-12-23T11:31:26.852793+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:31:26.852793+00:00",
+    "duration_ms": 5219,
+    "api_status": 200,
+    "client_ms": 5228,
+    "sent_at": "2026-12-23T11:31:21.627743+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/palantir/ab7e3425-81d5-4705-a7b5-cd60c8a45cdb",
+    "final_url": "https://jobs.lever.co/palantir/ab7e3425-81d5-4705-a7b5-cd60c8a45cdb",
+    "source": "Lever",
+    "evidence": [
+      "Source timed out.",
+      "Inaccessible source"
+    ],
+    "title": null,
+    "listing_id": "ab7e3425-81d5-4705-a7b5-cd60c8a45cdb",
+    "status": "Unverified",
+    "category": "Inaccessible source",
+    "reason": "Source timed out.",
+    "cached": false,
+    "decision": "Deprioritize",
+    "method": "HTTP",
+    "next_check": "2026-12-23T11:36:38.067374+00:00",
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [],
+        "reason": "Source timed out.",
+        "checked_at": "2026-12-23T11:31:38.067374+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:31:38.067374+00:00",
+    "duration_ms": 10844,
+    "api_status": 200,
+    "client_ms": 10855,
+    "sent_at": "2026-12-23T11:31:27.217271+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/sanctuary/44a0385e-a11d-476c-85f3-ce317da06e15",
+    "final_url": "https://jobs.lever.co/sanctuary/44a0385e-a11d-476c-85f3-ce317da06e15",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "listing_id": "44a0385e-a11d-476c-85f3-ce317da06e15",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.lever.co/sanctuary/44a0385e-a11d-476c-85f3-ce317da06e15",
+        "checked_at": "2026-12-23T11:31:41.036303+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:31:41.036303+00:00",
+    "duration_ms": 1859,
+    "api_status": 200,
+    "client_ms": 1862,
+    "sent_at": "2026-12-23T11:31:39.176334+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/notion/9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+    "final_url": "https://jobs.ashbyhq.com/notion/9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Notion",
+      "Location \u00b7 San Francisco",
+      "Requisition \u00b7 9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+      "Listing Id \u00b7 9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+      "Company \u00b7 Notion",
+      "Location \u00b7 San Francisco, California",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Notion",
+      "Location \u00b7 San Francisco",
+      "Requisition \u00b7 9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+      "Listing Id \u00b7 9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+      "Company \u00b7 Notion",
+      "Location \u00b7 San Francisco, California",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "Published job and application route match."
+    ],
+    "title": "Enterprise Business Development Representative",
+    "company": "Notion",
+    "location": "San Francisco, California",
+    "requisition": "9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+    "listing_id": "9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Published job and application route match.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "Application destination",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Notion",
+          "Location \u00b7 San Francisco",
+          "Requisition \u00b7 9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+          "Listing Id \u00b7 9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+          "Company \u00b7 Notion",
+          "Location \u00b7 San Francisco, California",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "reason": "Publisher lists this exact opening.",
+        "final_url": "https://jobs.ashbyhq.com/notion/9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+        "checked_at": "2026-12-23T11:31:45.050043+00:00"
+      },
+      {
+        "method": "Application destination",
+        "url": "https://jobs.ashbyhq.com/notion/9a406802-a19e-4b0f-b1e5-340b3a7af6fd/application",
+        "title": "Enterprise Business Development Representative",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Notion",
+          "Location \u00b7 San Francisco",
+          "Requisition \u00b7 9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+          "Listing Id \u00b7 9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+          "Company \u00b7 Notion",
+          "Location \u00b7 San Francisco, California",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "final_url": "https://jobs.ashbyhq.com/notion/9a406802-a19e-4b0f-b1e5-340b3a7af6fd/application",
+        "mime": "text/html",
+        "fallback": false,
+        "company": "Notion",
+        "location": "San Francisco, California",
+        "requisition": "9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+        "listing_id": "9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+        "reason": "Published job and application route match.",
+        "checked_at": "2026-12-23T11:31:45.050043+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:31:45.050043+00:00",
+    "duration_ms": 2906,
+    "api_status": 200,
+    "client_ms": 2910,
+    "sent_at": "2026-12-23T11:31:42.142482+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/Cambly/49491a8e-b548-4afb-8309-dc21b58850ac",
+    "final_url": "https://jobs.ashbyhq.com/Cambly/49491a8e-b548-4afb-8309-dc21b58850ac",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.ashbyhq.com/Cambly/49491a8e-b548-4afb-8309-dc21b58850ac",
+        "checked_at": "2026-12-23T11:31:46.559778+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:31:46.559778+00:00",
+    "duration_ms": 1157,
+    "api_status": 200,
+    "client_ms": 1157,
+    "sent_at": "2026-12-23T11:31:45.404886+00:00"
+  },
+  {
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8370889?gh_jid=8370889",
+    "final_url": "https://job-boards.greenhouse.io/cloudflare/jobs/8370889?gh_jid=8370889",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 301",
+      "HTTP 200",
+      "Apply control available",
+      "Application form present",
+      "Listing has an application path."
+    ],
+    "title": "Account Executive - Startups, Nordics",
+    "listing_id": "8370889",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 301",
+          "HTTP 200",
+          "Apply control available",
+          "Application form present"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://job-boards.greenhouse.io/cloudflare/jobs/8370889?gh_jid=8370889",
+        "checked_at": "2026-12-23T11:31:49.333724+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:31:49.333724+00:00",
+    "duration_ms": 2422,
+    "api_status": 200,
+    "client_ms": 2421,
+    "sent_at": "2026-12-23T11:31:46.914735+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/5982339004",
+    "final_url": "https://job-boards.greenhouse.io/horacemannservicecorporation?error=true",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 302",
+      "HTTP 200",
+      "Employer board redirected job with error=true",
+      "HTTP 404",
+      "HTTP 200",
+      "ID 5982339004 absent from all 17 published jobs",
+      "Job unavailable on its board and individual API."
+    ],
+    "title": null,
+    "listing_id": "5982339004",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Job unavailable on its board and individual API.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "Board redirect + public ATS",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 302",
+          "HTTP 200"
+        ],
+        "reason": "Redirected to a general careers page.",
+        "final_url": "https://job-boards.greenhouse.io/horacemannservicecorporation?error=true",
+        "checked_at": "2026-12-23T11:31:53.621405+00:00"
+      },
+      {
+        "method": "Board redirect + public ATS",
+        "evidence": [
+          "Employer board redirected job with error=true",
+          "HTTP 404",
+          "HTTP 200",
+          "ID 5982339004 absent from all 17 published jobs"
+        ],
+        "reason": "Job unavailable on its board and individual API.",
+        "final_url": "https://boards-api.greenhouse.io/v1/boards/horacemannservicecorporation/jobs",
+        "mime": "application/json",
+        "checked_at": "2026-12-23T11:31:53.621405+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:31:53.621405+00:00",
+    "duration_ms": 3937,
+    "api_status": 200,
+    "client_ms": 3936,
+    "sent_at": "2026-12-23T11:31:49.689867+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/palantir/1345438c-ebfc-4fa5-b545-30c1414f317c",
+    "final_url": "https://jobs.lever.co/palantir/1345438c-ebfc-4fa5-b545-30c1414f317c",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Palantir Technologies",
+      "Location \u00b7 Washington, D.C.",
+      "Apply control available",
+      "Listing has an application path."
+    ],
+    "title": "Backend Software Engineer - Defense",
+    "listing_id": "1345438c-ebfc-4fa5-b545-30c1414f317c",
+    "company": "Palantir Technologies",
+    "location": "Washington, D.C.",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Palantir Technologies",
+          "Location \u00b7 Washington, D.C.",
+          "Apply control available"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://jobs.lever.co/palantir/1345438c-ebfc-4fa5-b545-30c1414f317c",
+        "checked_at": "2026-12-23T11:32:00.195783+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:00.195783+00:00",
+    "duration_ms": 6204,
+    "api_status": 200,
+    "client_ms": 6217,
+    "sent_at": "2026-12-23T11:31:53.981451+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/theblockcrypto/00ecc02c-b30e-4d1b-a02b-2f400e53e66a",
+    "final_url": "https://jobs.lever.co/theblockcrypto/00ecc02c-b30e-4d1b-a02b-2f400e53e66a",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "listing_id": "00ecc02c-b30e-4d1b-a02b-2f400e53e66a",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.lever.co/theblockcrypto/00ecc02c-b30e-4d1b-a02b-2f400e53e66a",
+        "checked_at": "2026-12-23T11:32:02.681635+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:02.681635+00:00",
+    "duration_ms": 1375,
+    "api_status": 200,
+    "client_ms": 1380,
+    "sent_at": "2026-12-23T11:32:01.303480+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733",
+    "final_url": "https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Notion",
+      "Location \u00b7 Tokyo",
+      "Requisition \u00b7 c64a2cda-4c84-45bd-823d-f9141c316733",
+      "Listing Id \u00b7 c64a2cda-4c84-45bd-823d-f9141c316733",
+      "Company \u00b7 Notion",
+      "Location \u00b7 Tokyo, Japan",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Notion",
+      "Location \u00b7 Tokyo",
+      "Requisition \u00b7 c64a2cda-4c84-45bd-823d-f9141c316733",
+      "Listing Id \u00b7 c64a2cda-4c84-45bd-823d-f9141c316733",
+      "Company \u00b7 Notion",
+      "Location \u00b7 Tokyo, Japan",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "Published job and application route match."
+    ],
+    "title": "Business Development Representative",
+    "company": "Notion",
+    "location": "Tokyo, Japan",
+    "requisition": "c64a2cda-4c84-45bd-823d-f9141c316733",
+    "listing_id": "c64a2cda-4c84-45bd-823d-f9141c316733",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Published job and application route match.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "Application destination",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Notion",
+          "Location \u00b7 Tokyo",
+          "Requisition \u00b7 c64a2cda-4c84-45bd-823d-f9141c316733",
+          "Listing Id \u00b7 c64a2cda-4c84-45bd-823d-f9141c316733",
+          "Company \u00b7 Notion",
+          "Location \u00b7 Tokyo, Japan",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "reason": "Publisher lists this exact opening.",
+        "final_url": "https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733",
+        "checked_at": "2026-12-23T11:32:06.374513+00:00"
+      },
+      {
+        "method": "Application destination",
+        "url": "https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733/application",
+        "title": "Business Development Representative",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Notion",
+          "Location \u00b7 Tokyo",
+          "Requisition \u00b7 c64a2cda-4c84-45bd-823d-f9141c316733",
+          "Listing Id \u00b7 c64a2cda-4c84-45bd-823d-f9141c316733",
+          "Company \u00b7 Notion",
+          "Location \u00b7 Tokyo, Japan",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "final_url": "https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733/application",
+        "mime": "text/html",
+        "fallback": false,
+        "company": "Notion",
+        "location": "Tokyo, Japan",
+        "requisition": "c64a2cda-4c84-45bd-823d-f9141c316733",
+        "listing_id": "c64a2cda-4c84-45bd-823d-f9141c316733",
+        "reason": "Published job and application route match.",
+        "checked_at": "2026-12-23T11:32:06.374513+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:06.374513+00:00",
+    "duration_ms": 2594,
+    "api_status": 200,
+    "client_ms": 2590,
+    "sent_at": "2026-12-23T11:32:03.786970+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/Jerry/935c8e16-9191-4965-9273-14e0e1942ff2",
+    "final_url": "https://jobs.ashbyhq.com/Jerry/935c8e16-9191-4965-9273-14e0e1942ff2",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.ashbyhq.com/Jerry/935c8e16-9191-4965-9273-14e0e1942ff2",
+        "checked_at": "2026-12-23T11:32:07.843288+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:07.843288+00:00",
+    "duration_ms": 1110,
+    "api_status": 200,
+    "client_ms": 1115,
+    "sent_at": "2026-12-23T11:32:06.730216+00:00"
+  },
+  {
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8097321?gh_jid=8097321",
+    "final_url": "https://job-boards.greenhouse.io/cloudflare/jobs/8097321?gh_jid=8097321",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 301",
+      "HTTP 200",
+      "Apply control available",
+      "Application form present",
+      "Listing has an application path."
+    ],
+    "title": "AI Security Research & Red Team Engineer",
+    "listing_id": "8097321",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 301",
+          "HTTP 200",
+          "Apply control available",
+          "Application form present"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://job-boards.greenhouse.io/cloudflare/jobs/8097321?gh_jid=8097321",
+        "checked_at": "2026-12-23T11:32:10.430441+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:10.430441+00:00",
+    "duration_ms": 2219,
+    "api_status": 200,
+    "client_ms": 2233,
+    "sent_at": "2026-12-23T11:32:08.198915+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/7714834003",
+    "final_url": "https://job-boards.greenhouse.io/globalizationpartners?error=true",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 302",
+      "HTTP 200",
+      "Employer board redirected job with error=true",
+      "HTTP 404",
+      "HTTP 200",
+      "ID 7714834003 absent from all 34 published jobs",
+      "Job unavailable on its board and individual API."
+    ],
+    "title": null,
+    "listing_id": "7714834003",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Job unavailable on its board and individual API.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "Board redirect + public ATS",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 302",
+          "HTTP 200"
+        ],
+        "reason": "Redirected to a general careers page.",
+        "final_url": "https://job-boards.greenhouse.io/globalizationpartners?error=true",
+        "checked_at": "2026-12-23T11:32:15.537876+00:00"
+      },
+      {
+        "method": "Board redirect + public ATS",
+        "evidence": [
+          "Employer board redirected job with error=true",
+          "HTTP 404",
+          "HTTP 200",
+          "ID 7714834003 absent from all 34 published jobs"
+        ],
+        "reason": "Job unavailable on its board and individual API.",
+        "final_url": "https://boards-api.greenhouse.io/v1/boards/globalizationpartners/jobs",
+        "mime": "application/json",
+        "checked_at": "2026-12-23T11:32:15.537876+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:15.537876+00:00",
+    "duration_ms": 4750,
+    "api_status": 200,
+    "client_ms": 4754,
+    "sent_at": "2026-12-23T11:32:10.786449+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/palantir/d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5",
+    "final_url": "https://jobs.lever.co/palantir/d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Palantir Technologies",
+      "Location \u00b7 New York, NY",
+      "Apply control available",
+      "Listing has an application path."
+    ],
+    "title": "Backend Software Engineer - Defense",
+    "listing_id": "d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5",
+    "company": "Palantir Technologies",
+    "location": "New York, NY",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Palantir Technologies",
+          "Location \u00b7 New York, NY",
+          "Apply control available"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://jobs.lever.co/palantir/d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5",
+        "checked_at": "2026-12-23T11:32:18.089239+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:18.089239+00:00",
+    "duration_ms": 2203,
+    "api_status": 200,
+    "client_ms": 2195,
+    "sent_at": "2026-12-23T11:32:15.896317+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/pointclickcare/c9fecaa4-6c6f-477b-8b91-abb745aeb455",
+    "final_url": "https://jobs.lever.co/pointclickcare/c9fecaa4-6c6f-477b-8b91-abb745aeb455",
+    "source": "Lever",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "listing_id": "c9fecaa4-6c6f-477b-8b91-abb745aeb455",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.lever.co/pointclickcare/c9fecaa4-6c6f-477b-8b91-abb745aeb455",
+        "checked_at": "2026-12-23T11:32:21.013679+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:21.013679+00:00",
+    "duration_ms": 1813,
+    "api_status": 200,
+    "client_ms": 1820,
+    "sent_at": "2026-12-23T11:32:19.196865+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/notion/d02d5ff4-fea3-4be8-b142-cb120e966399",
+    "final_url": "https://jobs.ashbyhq.com/notion/d02d5ff4-fea3-4be8-b142-cb120e966399",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Notion",
+      "Location \u00b7 New York",
+      "Requisition \u00b7 d02d5ff4-fea3-4be8-b142-cb120e966399",
+      "Listing Id \u00b7 d02d5ff4-fea3-4be8-b142-cb120e966399",
+      "Company \u00b7 Notion",
+      "Location \u00b7 New York, New York",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "HTTP 200",
+      "JobPosting metadata",
+      "Company \u00b7 Notion",
+      "Location \u00b7 New York",
+      "Requisition \u00b7 d02d5ff4-fea3-4be8-b142-cb120e966399",
+      "Listing Id \u00b7 d02d5ff4-fea3-4be8-b142-cb120e966399",
+      "Company \u00b7 Notion",
+      "Location \u00b7 New York, New York",
+      "Ashby published posting \u00b7 matching board, ID and title",
+      "Published job and application route match."
+    ],
+    "title": "Manager, Sales Development",
+    "company": "Notion",
+    "location": "New York, New York",
+    "requisition": "d02d5ff4-fea3-4be8-b142-cb120e966399",
+    "listing_id": "d02d5ff4-fea3-4be8-b142-cb120e966399",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Published job and application route match.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "Application destination",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Notion",
+          "Location \u00b7 New York",
+          "Requisition \u00b7 d02d5ff4-fea3-4be8-b142-cb120e966399",
+          "Listing Id \u00b7 d02d5ff4-fea3-4be8-b142-cb120e966399",
+          "Company \u00b7 Notion",
+          "Location \u00b7 New York, New York",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "reason": "Publisher lists this exact opening.",
+        "final_url": "https://jobs.ashbyhq.com/notion/d02d5ff4-fea3-4be8-b142-cb120e966399",
+        "checked_at": "2026-12-23T11:32:24.961411+00:00"
+      },
+      {
+        "method": "Application destination",
+        "url": "https://jobs.ashbyhq.com/notion/d02d5ff4-fea3-4be8-b142-cb120e966399/application",
+        "title": "Manager, Sales Development",
+        "evidence": [
+          "HTTP 200",
+          "JobPosting metadata",
+          "Company \u00b7 Notion",
+          "Location \u00b7 New York",
+          "Requisition \u00b7 d02d5ff4-fea3-4be8-b142-cb120e966399",
+          "Listing Id \u00b7 d02d5ff4-fea3-4be8-b142-cb120e966399",
+          "Company \u00b7 Notion",
+          "Location \u00b7 New York, New York",
+          "Ashby published posting \u00b7 matching board, ID and title"
+        ],
+        "final_url": "https://jobs.ashbyhq.com/notion/d02d5ff4-fea3-4be8-b142-cb120e966399/application",
+        "mime": "text/html",
+        "fallback": false,
+        "company": "Notion",
+        "location": "New York, New York",
+        "requisition": "d02d5ff4-fea3-4be8-b142-cb120e966399",
+        "listing_id": "d02d5ff4-fea3-4be8-b142-cb120e966399",
+        "reason": "Published job and application route match.",
+        "checked_at": "2026-12-23T11:32:24.961411+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:24.961411+00:00",
+    "duration_ms": 2828,
+    "api_status": 200,
+    "client_ms": 2842,
+    "sent_at": "2026-12-23T11:32:22.122565+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/Zello/84006244-1cdd-4626-92ef-6abf7ac3d807",
+    "final_url": "https://jobs.ashbyhq.com/Zello/84006244-1cdd-4626-92ef-6abf7ac3d807",
+    "source": "Ashby",
+    "evidence": [
+      "HTTP 404",
+      "Listing returned HTTP 404."
+    ],
+    "title": null,
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Listing returned HTTP 404.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 404"
+        ],
+        "reason": "Listing returned HTTP 404.",
+        "final_url": "https://jobs.ashbyhq.com/Zello/84006244-1cdd-4626-92ef-6abf7ac3d807",
+        "checked_at": "2026-12-23T11:32:27.126908+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:27.126908+00:00",
+    "duration_ms": 1812,
+    "api_status": 200,
+    "client_ms": 1809,
+    "sent_at": "2026-12-23T11:32:25.320002+00:00"
+  },
+  {
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8497756?gh_jid=8497756",
+    "final_url": "https://job-boards.greenhouse.io/cloudflare/jobs/8497756?gh_jid=8497756",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 301",
+      "HTTP 200",
+      "Apply control available",
+      "Application form present",
+      "Listing has an application path."
+    ],
+    "title": "Associate Account Executive \u2013 New Business, Benelux Territory",
+    "listing_id": "8497756",
+    "status": "Active",
+    "category": "Confirmed open",
+    "reason": "Listing has an application path.",
+    "cached": false,
+    "decision": "Keep",
+    "method": "HTTP",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 301",
+          "HTTP 200",
+          "Apply control available",
+          "Application form present"
+        ],
+        "reason": "Listing has an application path.",
+        "final_url": "https://job-boards.greenhouse.io/cloudflare/jobs/8497756?gh_jid=8497756",
+        "checked_at": "2026-12-23T11:32:29.385668+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:29.385668+00:00",
+    "duration_ms": 1907,
+    "api_status": 200,
+    "client_ms": 1901,
+    "sent_at": "2026-12-23T11:32:27.485771+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/boxinc/jobs/7851783",
+    "final_url": "https://job-boards.greenhouse.io/boxinc?error=true",
+    "source": "Greenhouse",
+    "evidence": [
+      "HTTP 302",
+      "HTTP 200",
+      "Employer board redirected job with error=true",
+      "HTTP 404",
+      "HTTP 200",
+      "ID 7851783 absent from all 132 published jobs",
+      "Job unavailable on its board and individual API."
+    ],
+    "title": null,
+    "listing_id": "7851783",
+    "status": "Expired",
+    "category": "Confirmed closed",
+    "reason": "Job unavailable on its board and individual API.",
+    "cached": false,
+    "decision": "Remove",
+    "method": "Board redirect + public ATS",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 302",
+          "HTTP 200"
+        ],
+        "reason": "Redirected to a general careers page.",
+        "final_url": "https://job-boards.greenhouse.io/boxinc?error=true",
+        "checked_at": "2026-12-23T11:32:34.822006+00:00"
+      },
+      {
+        "method": "Board redirect + public ATS",
+        "evidence": [
+          "Employer board redirected job with error=true",
+          "HTTP 404",
+          "HTTP 200",
+          "ID 7851783 absent from all 132 published jobs"
+        ],
+        "reason": "Job unavailable on its board and individual API.",
+        "final_url": "https://boards-api.greenhouse.io/v1/boards/boxinc/jobs",
+        "mime": "application/json",
+        "checked_at": "2026-12-23T11:32:34.822006+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:34.822006+00:00",
+    "duration_ms": 5094,
+    "api_status": 200,
+    "client_ms": 5085,
+    "sent_at": "2026-12-23T11:32:29.740526+00:00"
+  },
+  {
+    "url": "https://unstop.com/internships/software-engineer-internship-visa-inc-1819764",
+    "final_url": null,
+    "source": "Unstop",
+    "evidence": [
+      "Could not verify robots policy (HTTP 403). Listing not requested.",
+      "Inaccessible source"
+    ],
+    "title": null,
+    "status": "Unverified",
+    "category": "Inaccessible source",
+    "reason": "Could not verify robots policy (HTTP 403). Listing not requested.",
+    "cached": false,
+    "decision": "Deprioritize",
+    "method": "URL and policy check",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "URL and policy check",
+        "evidence": [],
+        "reason": "Could not verify robots policy (HTTP 403). Listing not requested.",
+        "checked_at": "2026-12-23T11:32:36.411673+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:36.411673+00:00",
+    "duration_ms": 1218,
+    "api_status": 200,
+    "client_ms": 1231,
+    "sent_at": "2026-12-23T11:32:35.183019+00:00"
+  },
+  {
+    "url": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=191026918087&logstr=srprestapi",
+    "final_url": null,
+    "source": "Naukri",
+    "evidence": [
+      "Naukri reference 191026918087 \u00b7 application link",
+      "Naukri reference 191026918087",
+      "Exa \u00b7 searched \u00b7 5 results",
+      "Purili \u00b7 searched \u00b7 0 results",
+      "No unique employer posting linked to this listing ID.",
+      "Naukri requires a public job description link (/job-listings-\u2026). Application actions are never requested. No unique employer posting linked to this listing ID.",
+      "Inaccessible source"
+    ],
+    "title": null,
+    "listing_id": "191026918087",
+    "status": "Unverified",
+    "category": "Inaccessible source",
+    "reason": "Naukri requires a public job description link (/job-listings-\u2026). Application actions are never requested. No unique employer posting linked to this listing ID.",
+    "cached": false,
+    "decision": "Deprioritize",
+    "method": "Cross-check",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "URL and policy check",
+        "evidence": [
+          "Naukri reference 191026918087 \u00b7 application link"
+        ],
+        "reason": "Naukri requires a public job description link (/job-listings-\u2026). Application actions are never requested.",
+        "checked_at": "2026-12-23T11:32:40.720952+00:00"
+      },
+      {
+        "method": "Cross-check",
+        "evidence": [
+          "Naukri reference 191026918087",
+          "Exa \u00b7 searched \u00b7 5 results",
+          "Purili \u00b7 searched \u00b7 0 results",
+          "No unique employer posting linked to this listing ID."
+        ],
+        "reason": "No unique employer posting linked to this listing ID.",
+        "checked_at": "2026-12-23T11:32:40.720952+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:40.720952+00:00",
+    "duration_ms": 3953,
+    "api_status": 200,
+    "client_ms": 3955,
+    "sent_at": "2026-12-23T11:32:36.768697+00:00"
+  },
+  {
+    "url": "https://in.indeed.com/job/software-developer-d006501f7a9f15a7",
+    "final_url": null,
+    "source": "Indeed",
+    "evidence": [
+      "Indeed reference d006501f7a9f15a7",
+      "Exa \u00b7 searched \u00b7 5 results",
+      "Purili \u00b7 searched \u00b7 0 results",
+      "No unique employer posting linked to this listing ID.",
+      "Indeed India restricts automated checks on /job/ links. Use the employer\u2019s posting if available. No unique employer posting linked to this listing ID.",
+      "Inaccessible source"
+    ],
+    "title": null,
+    "listing_id": "d006501f7a9f15a7",
+    "status": "Unverified",
+    "category": "Inaccessible source",
+    "reason": "Indeed India restricts automated checks on /job/ links. Use the employer\u2019s posting if available. No unique employer posting linked to this listing ID.",
+    "cached": false,
+    "decision": "Deprioritize",
+    "method": "Cross-check",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "URL and policy check",
+        "evidence": [],
+        "reason": "Indeed India restricts automated checks on /job/ links. Use the employer\u2019s posting if available.",
+        "checked_at": "2026-12-23T11:32:45.258154+00:00"
+      },
+      {
+        "method": "Cross-check",
+        "evidence": [
+          "Indeed reference d006501f7a9f15a7",
+          "Exa \u00b7 searched \u00b7 5 results",
+          "Purili \u00b7 searched \u00b7 0 results",
+          "No unique employer posting linked to this listing ID."
+        ],
+        "reason": "No unique employer posting linked to this listing ID.",
+        "checked_at": "2026-12-23T11:32:45.258154+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:45.258154+00:00",
+    "duration_ms": 4125,
+    "api_status": 200,
+    "client_ms": 4141,
+    "sent_at": "2026-12-23T11:32:41.119472+00:00"
+  },
+  {
+    "url": "https://www.instahyre.com/job-507097-software-engineer-apprentice-at-bank-of-america-gurgaon-hyderabad-mumbai/",
+    "final_url": "https://www.instahyre.com/job-507097-software-engineer-apprentice-at-bank-of-america-gurgaon-hyderabad-mumbai/",
+    "source": "Instahyre",
+    "evidence": [
+      "HTTP 403",
+      "Instahyre reference 507097",
+      "HTTP 200",
+      "Bank of America \u00b7 searched 2076 official posting URLs for software engineer apprentice",
+      "0 possible employer matches",
+      "Exa \u00b7 searched \u00b7 5 results",
+      "Purili \u00b7 searched \u00b7 0 results",
+      "No unique employer posting linked to this listing ID.",
+      "Instahyre denied access (HTTP 403). Try the employer\u2019s public job page. No unique employer posting linked to this listing ID.",
+      "Inaccessible source"
+    ],
+    "title": null,
+    "listing_id": "507097",
+    "status": "Unverified",
+    "category": "Inaccessible source",
+    "reason": "Instahyre denied access (HTTP 403). Try the employer\u2019s public job page. No unique employer posting linked to this listing ID.",
+    "cached": false,
+    "decision": "Deprioritize",
+    "method": "Cross-check",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "HTTP",
+        "evidence": [
+          "HTTP 403"
+        ],
+        "reason": "Instahyre denied access (HTTP 403). Try the employer\u2019s public job page.",
+        "final_url": "https://www.instahyre.com/job-507097-software-engineer-apprentice-at-bank-of-america-gurgaon-hyderabad-mumbai/",
+        "checked_at": "2026-12-23T11:32:55.972071+00:00"
+      },
+      {
+        "method": "Cross-check",
+        "evidence": [
+          "Instahyre reference 507097",
+          "HTTP 200",
+          "Bank of America \u00b7 searched 2076 official posting URLs for software engineer apprentice",
+          "0 possible employer matches",
+          "Exa \u00b7 searched \u00b7 5 results",
+          "Purili \u00b7 searched \u00b7 0 results",
+          "No unique employer posting linked to this listing ID."
+        ],
+        "final_url": "https://careers.bankofamerica.com/sitemap_main.xml",
+        "mime": "application/xml",
+        "reason": "No unique employer posting linked to this listing ID.",
+        "checked_at": "2026-12-23T11:32:55.972071+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:55.972071+00:00",
+    "duration_ms": 10328,
+    "api_status": 200,
+    "client_ms": 10333,
+    "sent_at": "2026-12-23T11:32:45.642104+00:00"
+  },
+  {
+    "url": "https://www.workatastartup.com/jobs/13302",
+    "final_url": null,
+    "source": "Work at a Startup",
+    "evidence": [
+      "Source needs permission for automated checks.",
+      "Inaccessible source"
+    ],
+    "title": null,
+    "listing_id": "13302",
+    "status": "Unverified",
+    "category": "Inaccessible source",
+    "reason": "Source needs permission for automated checks.",
+    "cached": false,
+    "decision": "Deprioritize",
+    "method": "URL and policy check",
+    "next_check": null,
+    "attempts": [
+      {
+        "method": "URL and policy check",
+        "evidence": [],
+        "reason": "Source needs permission for automated checks.",
+        "checked_at": "2026-12-23T11:32:57.128624+00:00"
+      }
+    ],
+    "checked_at": "2026-12-23T11:32:57.128624+00:00",
+    "duration_ms": 797,
+    "api_status": 200,
+    "client_ms": 802,
+    "sent_at": "2026-12-23T11:32:56.329799+00:00"
+  }
+]

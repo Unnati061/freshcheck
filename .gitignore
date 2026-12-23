@@ -1,0 +1,26 @@
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.log
+.venv/
+venv/
+.openai/
+.wrangler/
+.dev.vars*
+__pycache__/
+.pytest_cache/
+*.py[cod]
+node_modules/
+dist/
+client/
+.DS_Store
+coverage/
+.idea/
+.vscode/
+release/*-trial*.json

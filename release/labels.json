@@ -1,0 +1,342 @@
+[
+  {
+    "url": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd",
+    "source": "Lever",
+    "company": "Palantir",
+    "title": "Administrative Business Partner",
+    "expected": "Active",
+    "evidence": "Current public posting with application URL https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd/apply",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.603850+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/webfx/cf2e63c1-94ba-4478-b1cd-acc54cadfc75",
+    "source": "Lever",
+    "company": "WebFX",
+    "title": "Business Data Analyst Internship",
+    "expected": "Expired",
+    "evidence": "Archived role. Direct HTTP 404 and explicit Lever posting removal notice.",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.605845+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0",
+    "source": "Ashby",
+    "company": "Notion",
+    "title": "Head of Global Security Assurance",
+    "expected": "Active",
+    "evidence": "Current public posting with application URL https://jobs.ashbyhq.com/notion/939da8ac-3f55-4e23-8b13-ed4867a8f4e0/application",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.640781+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/ramp/16ebfcfc-467b-40e5-b23e-a4d95db05539",
+    "source": "Ashby",
+    "company": "Ramp",
+    "title": "Backend Software Engineering Internship",
+    "expected": "Expired",
+    "evidence": "Archived role. Public posting and application route both HTTP 404.",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.641750+00:00"
+  },
+  {
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8420352?gh_jid=8420352",
+    "source": "Greenhouse",
+    "company": "Cloudflare",
+    "title": "Account Executive, Commercial",
+    "expected": "Active",
+    "evidence": "Current board ID and individual public API record with 14 application questions",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.664686+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/chicagotradingreferral/jobs/4392223005",
+    "source": "Greenhouse",
+    "company": "Chicago Trading Company",
+    "title": "Quant Trading Associate Intern",
+    "expected": "Expired",
+    "evidence": "Archived role. Direct 302 to employer board with error=true. Job API 404. ID absent from 1 published roles.",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.684631+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/palantir/e8576397-de3b-41dd-8c34-34cad0e2ad4f",
+    "source": "Lever",
+    "company": "Palantir",
+    "title": "Administrative Business Partner - UK Government",
+    "expected": "Active",
+    "evidence": "Current public posting with application URL https://jobs.lever.co/palantir/e8576397-de3b-41dd-8c34-34cad0e2ad4f/apply",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.737487+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/ambirobotics/e533e041-2c8f-4fb9-863e-e595b6e106fe",
+    "source": "Lever",
+    "company": "Ambi Robotics",
+    "title": "ML Software Engineering Intern - MS",
+    "expected": "Expired",
+    "evidence": "Archived role. Direct HTTP 404 and explicit Lever posting removal notice.",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.738486+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb",
+    "source": "Ashby",
+    "company": "Notion",
+    "title": "Enterprise Business Development Representative",
+    "expected": "Active",
+    "evidence": "Current public posting with application URL https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb/application",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.771394+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/Athelas/693acb64-2be9-4633-9c88-09285faa8dc9",
+    "source": "Ashby",
+    "company": "Athelas",
+    "title": "Software Engineer Intern",
+    "expected": "Expired",
+    "evidence": "Archived role. Public posting and application route both HTTP 404.",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.773391+00:00"
+  },
+  {
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8398623?gh_jid=8398623",
+    "source": "Greenhouse",
+    "company": "Cloudflare",
+    "title": "Account Executive Public Sector UKI Central Government",
+    "expected": "Active",
+    "evidence": "Current board ID and individual public API record with 11 application questions",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.789345+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/onapsis/jobs/8490508002",
+    "source": "Greenhouse",
+    "company": "Onapsis",
+    "title": "Go-to-Market AI Pod Intern",
+    "expected": "Expired",
+    "evidence": "Archived role. Direct 302 to employer board with error=true. Job API 404. ID absent from 20 published roles.",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.790342+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/palantir/ab7e3425-81d5-4705-a7b5-cd60c8a45cdb",
+    "source": "Lever",
+    "company": "Palantir",
+    "title": "Backend Software Engineer - Application Development",
+    "expected": "Active",
+    "evidence": "Current public posting with application URL https://jobs.lever.co/palantir/ab7e3425-81d5-4705-a7b5-cd60c8a45cdb/apply",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.839210+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/sanctuary/44a0385e-a11d-476c-85f3-ce317da06e15",
+    "source": "Lever",
+    "company": "Sanctuary",
+    "title": "Software Co-op: Systems Integration",
+    "expected": "Expired",
+    "evidence": "Archived role. Direct HTTP 404 and explicit Lever posting removal notice.",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.840209+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/notion/9a406802-a19e-4b0f-b1e5-340b3a7af6fd",
+    "source": "Ashby",
+    "company": "Notion",
+    "title": "Enterprise Business Development Representative",
+    "expected": "Active",
+    "evidence": "Current public posting with application URL https://jobs.ashbyhq.com/notion/9a406802-a19e-4b0f-b1e5-340b3a7af6fd/application",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.866134+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/Cambly/49491a8e-b548-4afb-8309-dc21b58850ac",
+    "source": "Ashby",
+    "company": "Cambly",
+    "title": "Software Engineering Internship - Summer 2024",
+    "expected": "Expired",
+    "evidence": "Archived role. Public posting and application route both HTTP 404.",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.867131+00:00"
+  },
+  {
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8370889?gh_jid=8370889",
+    "source": "Greenhouse",
+    "company": "Cloudflare",
+    "title": "Account Executive - Startups, Nordics",
+    "expected": "Active",
+    "evidence": "Current board ID and individual public API record with 9 application questions",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.884101+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/5982339004",
+    "source": "Greenhouse",
+    "company": "Horace Mann",
+    "title": "Software Engineer Intern",
+    "expected": "Expired",
+    "evidence": "Archived role. Direct 302 to employer board with error=true. Job API 404. ID absent from 17 published roles.",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.885086+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/palantir/1345438c-ebfc-4fa5-b545-30c1414f317c",
+    "source": "Lever",
+    "company": "Palantir",
+    "title": "Backend Software Engineer - Defense",
+    "expected": "Active",
+    "evidence": "Current public posting with application URL https://jobs.lever.co/palantir/1345438c-ebfc-4fa5-b545-30c1414f317c/apply",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.942927+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/theblockcrypto/00ecc02c-b30e-4d1b-a02b-2f400e53e66a",
+    "source": "Lever",
+    "company": "The Block",
+    "title": "Research Intern - Data",
+    "expected": "Expired",
+    "evidence": "Archived role. Direct HTTP 404 and explicit Lever posting removal notice.",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.943926+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733",
+    "source": "Ashby",
+    "company": "Notion",
+    "title": "Business Development Representative",
+    "expected": "Active",
+    "evidence": "Current public posting with application URL https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733/application",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.979854+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/Jerry/935c8e16-9191-4965-9273-14e0e1942ff2",
+    "source": "Ashby",
+    "company": "Jerry",
+    "title": "Editorial Intern",
+    "expected": "Expired",
+    "evidence": "Archived role. Public posting and application route both HTTP 404.",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.980823+00:00"
+  },
+  {
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8097321?gh_jid=8097321",
+    "source": "Greenhouse",
+    "company": "Cloudflare",
+    "title": "AI Security Research & Red Team Engineer",
+    "expected": "Active",
+    "evidence": "Current board ID and individual public API record with 13 application questions",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.994821+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/7714834003",
+    "source": "Greenhouse",
+    "company": "Globalization Partners",
+    "title": "Software Engineering Intern",
+    "expected": "Expired",
+    "evidence": "Archived role. Direct 302 to employer board with error=true. Job API 404. ID absent from 34 published roles.",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:21.995783+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/palantir/d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5",
+    "source": "Lever",
+    "company": "Palantir",
+    "title": "Backend Software Engineer - Defense",
+    "expected": "Active",
+    "evidence": "Current public posting with application URL https://jobs.lever.co/palantir/d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5/apply",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:22.047639+00:00"
+  },
+  {
+    "url": "https://jobs.lever.co/pointclickcare/c9fecaa4-6c6f-477b-8b91-abb745aeb455",
+    "source": "Lever",
+    "company": "PointClickCare",
+    "title": "Jr.Database Administrator Co-op",
+    "expected": "Expired",
+    "evidence": "Archived role. Direct HTTP 404 and explicit Lever posting removal notice.",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:22.048637+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/notion/d02d5ff4-fea3-4be8-b142-cb120e966399",
+    "source": "Ashby",
+    "company": "Notion",
+    "title": "Manager, Sales Development",
+    "expected": "Active",
+    "evidence": "Current public posting with application URL https://jobs.ashbyhq.com/notion/d02d5ff4-fea3-4be8-b142-cb120e966399/application",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:22.086536+00:00"
+  },
+  {
+    "url": "https://jobs.ashbyhq.com/Zello/84006244-1cdd-4626-92ef-6abf7ac3d807",
+    "source": "Ashby",
+    "company": "Zello",
+    "title": "Data Analyst Intern",
+    "expected": "Expired",
+    "evidence": "Archived role. Public posting and application route both HTTP 404.",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:22.087532+00:00"
+  },
+  {
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8497756?gh_jid=8497756",
+    "source": "Greenhouse",
+    "company": "Cloudflare",
+    "title": "Associate Account Executive \u2013 New Business, Benelux Territory",
+    "expected": "Active",
+    "evidence": "Current board ID and individual public API record with 14 application questions",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:22.101495+00:00"
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/boxinc/jobs/7851783",
+    "source": "Greenhouse",
+    "company": "Box",
+    "title": "Product Management Intern",
+    "expected": "Expired",
+    "evidence": "Archived role. Direct 302 to employer board with error=true. Job API 404. ID absent from 132 published roles.",
+    "group": "supported",
+    "reviewed": "2026-12-23T11:27:22.102491+00:00"
+  },
+  {
+    "url": "https://unstop.com/internships/software-engineer-internship-visa-inc-1819764",
+    "source": "Unstop",
+    "group": "restricted",
+    "expected": "Expired",
+    "evidence": "Public AMP page | Closed 3 Dec 2026",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "url": "https://www.naukri.com/cloudgateway-apply/apply-services/v0/apply/saveCompanyApply?id=&file=191026918087&logstr=srprestapi",
+    "source": "Naukri",
+    "group": "restricted",
+    "expected": "Unknown",
+    "evidence": "No independently verified status",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "url": "https://in.indeed.com/job/software-developer-d006501f7a9f15a7",
+    "source": "Indeed",
+    "group": "restricted",
+    "expected": "Unknown",
+    "evidence": "No independently verified status",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "url": "https://www.instahyre.com/job-507097-software-engineer-apprentice-at-bank-of-america-gurgaon-hyderabad-mumbai/",
+    "source": "Instahyre",
+    "group": "restricted",
+    "expected": "Unknown",
+    "evidence": "No independently verified status",
+    "reviewed": "2026-12-23"
+  },
+  {
+    "url": "https://www.workatastartup.com/jobs/13302",
+    "source": "Work at a Startup",
+    "group": "restricted",
+    "expected": "Unknown",
+    "evidence": "Automation permission unavailable",
+    "reviewed": "2026-12-23"
+  }
+]
